@@ -2,9 +2,11 @@
 
 Research code and reproducibility materials for an RT-DETR-L study of **where to place LoRA adapters** and **which adapter factors to share** in three-client federated aerial-object detection. The primary evaluation uses AOD-4, with an additional source-clean VisDrone2019-DET replication. The predefined reference configuration is **FedLoRA-AB, Backbone+Decoder, rank 8**.
 
-> **Artifact status.** The 12-checkpoint paper-core archive is publicly available from the [paper-core-checkpoints-v1.0.0 Release](https://github.com/tedrudwls/Where-to-Adapt-and-What-to-Share-Federated-LoRA-for-Aerial-Object-Detection/releases/tag/paper-core-checkpoints-v1.0.0). Its unauthenticated re-download, checksum, structural verification, and representative GPU replay passed; see the [public release acceptance receipt](artifacts/public_release_acceptance_receipt.json). Checkpoints remain outside ordinary Git history, and the remaining 84 indexed checkpoints, complete result bundle, AOD-4 data, and `rtdetr-l.pt` are not part of this Release.
+**Revision artifacts.** The versioned package covers 229 evaluation records and 217 distinct selected checkpoints. It includes executable study runners, 21 split manifests, the five study summary tables and their regeneration scripts. Use the release guide to locate the weight TAR for a single run and verify a restored model on a held validation image. [Release guide](docs/ACCESS_REVISION.md) · [Weight assets](https://github.com/tedrudwls/Where-to-Adapt-and-What-to-Share-Federated-LoRA-for-Aerial-Object-Detection/releases/tag/access-revision-v1.0.0) · [Regenerated tables](reproducibility/access-revision/tables/generated)
 
-## At a glance
+The sections below preserve the original submission's results. For the subsequent AOD-4 source-filtered evaluation, video-grouped retraining, parameter-matched placement comparison, LoRA-FAIR and FedProx comparisons, and official-protocol VisDrone rescoring, see the [revision results](docs/ACCESS_REVISION.md#results).
+
+## Original submission at a glance
 
 - **Primary task:** four-class detection (airplane, bird, drone, helicopter) on the official AOD-4 v6 COCO train/validation/test export.
 - **Cross-dataset replication:** ten-class detection on a source-clean VisDrone2019-DET split, evaluated with derived COCO-style metrics rather than the official challenge protocol.
@@ -15,7 +17,7 @@ Research code and reproducibility materials for an RT-DETR-L study of **where to
 
 ![Accuracy–payload operating points](assets/operating_points.png)
 
-## Main results
+## Original submission results
 
 All AP values below are on a **0–100** scale. Entries are mean ± sample standard deviation over three paired `(training seed, partition seed)` runs. “Client-macro AP” averages each aligned model's AP on its own client's test partition; “common-test AP” evaluates each aligned model on the same complete official test split and averages the resulting AP values. The common-test score is not an ensemble.
 
@@ -104,17 +106,17 @@ The reported runs used Python 3.9.18, PyTorch 2.5.1+cu124, torchvision 0.20.1, a
 ## Data and artifacts
 
 - Download the public [AOD-4 dataset (Mendeley Data, Version 1)](https://doi.org/10.17632/cd5z895tr2.1) and use the historical AOD-4 v6 COCO export membership: 15,761 train, 4,514 validation, and 2,241 test images. The raw images are **not redistributed here**. See [Dataset and splits](docs/DATASET.md).
-- The official VisDrone2019-DET archives, source-clean manifests, run outputs, and VisDrone checkpoints are **not redistributed in this repository or the paper-core Release**. The README reports the frozen 24-run cross-dataset result and its evaluation boundary; the current public replay and checkpoint artifacts remain AOD-4-only.
-- A compact summary and SHA-256 inventory of nine historical schema-v7 split manifests are preserved under [`provenance/splits/`](provenance/splits/) for audit. The complete manifests are a pending separate artifact; they contain original-server paths and must **not** be edited in place. Regenerate local splits for a different data root.
-- The [selected-checkpoint index](artifacts/checkpoint_index.json) covers 96 validation-selected models (4,554,894,872 bytes in total). A user-reported read-only server check verified all 96 against their recorded sizes and SHA-256 values. Twelve primary checkpoints are now available in the verified [paper-core Release](https://github.com/tedrudwls/Where-to-Adapt-and-What-to-Share-Federated-LoRA-for-Aerial-Object-Detection/releases/tag/paper-core-checkpoints-v1.0.0); the remaining 84 and a complete 96-checkpoint release remain pending. See [Checkpoints](docs/CHECKPOINTS.md).
+- The VisDrone runner guide documents acquisition of the source dataset, the six source-clean manifests, training and official-protocol evaluation. [VisDrone runners](reproducibility/access-revision/runners/visdrone/README.md)
+- The revision package includes the nine historical AOD-4 manifests with portable data roots and records the original identities. [Split documentation](reproducibility/access-revision/splits/README.md)
+- The revision checkpoint index connects each selected experiment to its distributed weight identity. For the 96 historical models, 12 are in the original paper-core archive and the other 84 are in the three historical TARs of the revision release. [Checkpoint catalog](reproducibility/access-revision/artifacts/checkpoints.csv)
 - The [paper-core checkpoint release](docs/PAPER_CORE_RELEASE.md) contains Full FT, FedLoRA-AB, FedLoRA-A, and FedLoRA-B for seeds 42/43/44. Its 391,100,405-byte archive has SHA-256 `a6a09f7e89d72d09a426cd4dddf831d8dba937be43dde0ada3db9f6ba86aa116`; an unauthenticated clean download passed 12/12 structural verification, and the included seed-42 FedLoRA-A checkpoint passed the 2,241-image GPU replay with maximum absolute error `0.0`. The standalone representative archive described in the [preparatory procedure](docs/REPRESENTATIVE_RELEASE.md) was not separately published.
-- The 96 complete result JSONs, their derived tables, and the frozen MIA audit are separate research artifacts. The received JSON archive's [SHA-256](artifacts/result_bundle_sha256.txt) is recorded, but its publication location and immutable release identifier will be added only after upload and verification.
+- The revision tag contains per-run metrics, source-result identities and table-generation inputs. The original result bundle digest is retained in the historical artifact inventory. [Revision metrics](reproducibility/access-revision/results/run_metrics.json) · [Original bundle identity](artifacts/result_bundle_sha256.txt)
 - The [server-source comparison](provenance/SERVER_SOURCE_COMPARISON.md) distinguishes byte-identical experiment code from five documented release-only portability/comment edits; recovery/evidence utilities are a separate pending review.
 - The [held-out qualitative protocol](docs/QUALITATIVE_TEST.md) documents the seed-43/client-1 zero-local-training-support case, the ground-truth-only p10/p50/p90 selection rule, and the reporting boundaries. The README displays the p10 and p50 static figures; the frozen, path-sanitized selection and prediction record is available as [qualitative metadata](artifacts/qualitative_unseen_helicopter_s43_c1.json). No additional case-specific visualization code is required to interpret the committed figures.
 
 ## Interpretation boundaries
 
-The official export has 281 key/hash-connected source components spanning at least two train/validation/test splits, including two exact-SHA cross-split collision signals. Those numbers are **not counts of duplicated images**. Official-split AP is not demonstrated to be source- or semantic-sequence-disjoint; source-filtered detection AP was not computed. The endpoint membership-inference experiments are attack-specific observations, **not differential privacy, server-update protection, or a confidentiality guarantee**. See [Security audit scope](docs/SECURITY_AUDIT.md).
+The official export has 281 key/hash-connected source components spanning at least two train/validation/test splits, including two exact-SHA cross-split collision signals. Those numbers are **not counts of duplicated images**. The original split can place related frames on both sides of an evaluation. The revision therefore also reports a source-filtered test on 2,036 images and a separate video-derived experiment whose split keeps inferred source groups intact. [Revision study tables](reproducibility/access-revision/tables/generated) The endpoint membership-inference experiments are attack-specific observations, **not differential privacy, server-update protection, or a confidentiality guarantee**. See [Security audit scope](docs/SECURITY_AUDIT.md).
 
 ## Repository layout
 
@@ -125,6 +127,7 @@ The official export has 281 key/hash-connected source components spanning at lea
 | `scripts/` | Split generation, run launchers, aggregation, audits |
 | `tests/` | Unit/regression tests |
 | `provenance/splits/` | Compact historical split summary and full-manifest SHA-256 inventory |
+| `reproducibility/access-revision/` | Versioned revision runners, split manifests, per-run metrics, checkpoints index and table-generation inputs |
 | `artifacts/checkpoint_index.json` | Expected checkpoint SHA-256, size and experiment ID; no binaries |
 | `artifacts/*replay_manifest.json` | Path-free, hash-pinned representative test replay metadata |
 | `artifacts/public_release_acceptance_receipt.json` | Path-free public-download, structural-verification and representative GPU-replay receipt |
