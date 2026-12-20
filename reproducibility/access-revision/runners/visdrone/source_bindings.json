@@ -1,0 +1,71 @@
+{
+  "source_collection_sha256": "c4e738d81199f0dd54a797e692ef74e68a2f7d153a90d5ea65ffd01d65a3b711",
+  "files": {
+    "scripts/run_visdrone_cell.sh": {
+      "source_member": "project/scripts/run_visdrone_cell.sh",
+      "source_sha256": "8299d94325b55f6747ef0b195089f939e7056a1f5662b4c2b3c7555a83072580",
+      "public_sha256": "695b06226945b1f878919b8a32c8489a086fe02e78ddf76bad655313f6d728d2",
+      "byte_identical": false
+    },
+    "scripts/prepare_visdrone_fl_data.py": {
+      "source_member": "project/scripts/prepare_visdrone_fl_data.py",
+      "source_sha256": "d8e7edbdf2f9dfcc2c32b9b496b35df85b89c84e70b0ff5dedf32bee1459fcb5",
+      "public_sha256": "d8e7edbdf2f9dfcc2c32b9b496b35df85b89c84e70b0ff5dedf32bee1459fcb5",
+      "byte_identical": true
+    },
+    "scripts/result_complete.py": {
+      "source_member": "project/scripts/result_complete.py",
+      "source_sha256": "112e5daa8e6552d2cf9fea630d023792cf4d112bb14f3c632f0309cf20549a10",
+      "public_sha256": "112e5daa8e6552d2cf9fea630d023792cf4d112bb14f3c632f0309cf20549a10",
+      "byte_identical": true
+    },
+    "scripts/result_gate.sh": {
+      "source_member": "project/scripts/result_gate.sh",
+      "source_sha256": "cd4745f7b0a8ebd53456366a74a683b21b545b933a7a5d2f95b203551978dc1d",
+      "public_sha256": "cd4745f7b0a8ebd53456366a74a683b21b545b933a7a5d2f95b203551978dc1d",
+      "byte_identical": true
+    },
+    "visdrone_official_eval.py": {
+      "source_member": "tools/visdrone_evaluator/visdrone_official_eval.py",
+      "source_sha256": "0aa9eb7609e1cf45cd509e155e48b02dd44038cb62fe9a798f527a6e999fefa4",
+      "public_sha256": "0aa9eb7609e1cf45cd509e155e48b02dd44038cb62fe9a798f527a6e999fefa4",
+      "byte_identical": true
+    },
+    "validate_official_oracle.py": {
+      "source_member": "tools/visdrone_evaluator/validate_official_oracle.py",
+      "source_sha256": "18641241c23a32a767af5cb2feac5eef2ffd492f73479617359f72b9b87d5a99",
+      "public_sha256": "18641241c23a32a767af5cb2feac5eef2ffd492f73479617359f72b9b87d5a99",
+      "byte_identical": true
+    },
+    "test_visdrone_official_eval.py": {
+      "source_member": "tools/visdrone_evaluator/test_visdrone_official_eval.py",
+      "source_sha256": "c6419f4295c48084ff8b4a5110c48cab7ff592070cee055e3cb3493f0876c9c2",
+      "public_sha256": "c6419f4295c48084ff8b4a5110c48cab7ff592070cee055e3cb3493f0876c9c2",
+      "byte_identical": true
+    },
+    "OFFICIAL_EVALUATOR_PROVENANCE.json": {
+      "source_member": "tools/visdrone_evaluator/OFFICIAL_EVALUATOR_PROVENANCE.json",
+      "source_sha256": "752a7a332c091557546e48e45705e044ae49320e9a9bd075425778bc12399583",
+      "public_sha256": "4b1c33e58dfdab46aba59a7d26d12d8ede0315cc2949bcbbf6f37377de9f0831",
+      "byte_identical": false
+    },
+    "replay_helpers.py": {
+      "source_member": "tools/visdrone_evaluator/replay_visdrone_selected.py",
+      "source_sha256": "7379e08c11c6f6d0a43dd0cdacc82e08f92aa0f6f1ea2325f55a7d1a3c3fa49f",
+      "public_sha256": "9ccec3924afb1d19b07f3bae10802e08970f53091b64ab0078ecd6eadd604da6",
+      "byte_identical": false
+    },
+    "protocol.json": {
+      "source_member": "tools/visdrone_evaluator/reference.json",
+      "source_sha256": "1b90d64a5d608548475e61c7bc1a6dad5bfd63f03cb5819145d22e5cde45fd34",
+      "public_sha256": "b00ba416a109a3bc7b7bbe60cc542783f3dc32734e33f585793308805f7ebb73",
+      "byte_identical": false
+    }
+  },
+  "adaptations": {
+    "scripts/run_visdrone_cell.sh": "Replace site-specific fallback locations with required runtime and dataset environment settings.",
+    "OFFICIAL_EVALUATOR_PROVENANCE.json": "The upstream MATLAB source files must be supplied separately.",
+    "replay_helpers.py": "Extract validated function bodies for round selection, checkpoint metadata, model arguments and official detector output.",
+    "protocol.json": "Retain the frozen run policy, selected rounds and split/weight identities. The base-weight filename is provided by CLI; test memberships are read from pinned split JSON."
+  }
+}

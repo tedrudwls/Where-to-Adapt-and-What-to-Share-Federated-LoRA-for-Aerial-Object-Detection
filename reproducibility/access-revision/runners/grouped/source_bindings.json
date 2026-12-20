@@ -1,0 +1,72 @@
+{
+  "fair/fair_core.py": {
+    "source_member": "fair_cpu_tools/fair_core.py",
+    "source_sha256": "9c98a90022f50be669511501cbfe274e83cceaeb522a413c7c8cd0ee2657a70b",
+    "packaged_sha256": "9c98a90022f50be669511501cbfe274e83cceaeb522a413c7c8cd0ee2657a70b"
+  },
+  "fair/fair_runtime.py": {
+    "source_member": "fair_cpu_tools/fair_runtime.py",
+    "source_sha256": "ceb5a15bcfc543cc74ac4709000543253ea56c05084b8091e6e68f0a84bfcbc6",
+    "packaged_sha256": "7855c01fe7896ce4b991e6fba4a2de58995608b89fcf439930137989818cacf8"
+  },
+  "fair/run_fair_cell.py": {
+    "source_member": "fair_train_tools/run_fair_cell.py",
+    "source_sha256": "a6b9ccd3cb51b4efb548ef82ec7c2cb285e49122b9ceb9053cf7eecc0a7b4327",
+    "packaged_sha256": "e769090c515f9afe807d52f9bb3ccb7f71dfcf85ba0c0baecfef6b14d41b72e0"
+  },
+  "fair/dataset_overlay.py": {
+    "source_member": "fair_train_tools/dataset_overlay.py",
+    "source_sha256": "9919c7ca544ecabc49f7473f30a3b9d17fc6ec5b6db91f9aa3d9402850216864",
+    "packaged_sha256": "9919c7ca544ecabc49f7473f30a3b9d17fc6ec5b6db91f9aa3d9402850216864"
+  },
+  "fair/tests/test_fair_core.py": {
+    "source_member": "fair_cpu_tools/tests/test_fair_core.py",
+    "source_sha256": "5148ddb339959f8f24004a59c21e554d7984ad73c0e01d16a5062f309ea1f613",
+    "packaged_sha256": "5148ddb339959f8f24004a59c21e554d7984ad73c0e01d16a5062f309ea1f613"
+  },
+  "fair/tests/test_fair_cell_runtime.py": {
+    "source_member": "fair_train_tools/tests/test_fair_cell_runtime.py",
+    "source_sha256": "3eea8917342dbc8d8f0bab08eca306de27fbd5639bfb6278b9f9315dbff96114",
+    "packaged_sha256": "53f82137f3ef77e78b9aceb8b783f2ce7c9f74f98688d530f791e1d6ae04b798"
+  },
+  "arguments.py": {
+    "source_member": "tools/aod4_primary_queue/queue_arguments.py",
+    "source_sha256": "fef0d3a2824031e40ede2931c16e49d95feb2916169d92bdc8b410ccb3d19aa4",
+    "packaged_sha256": "b0b65c9914f02943431aca1d442896ff47f0f99b2a7a5b0e9ad840729c7206e1"
+  },
+  "gates/primary_gate.py": {
+    "source_member": "tools/aod4_primary_queue/primary_gate.py",
+    "source_sha256": "5625de7d9034ea5b1df8fddbabbfa93ba49bf395bae0b6b19f7c6e1a79530553",
+    "packaged_sha256": "5625de7d9034ea5b1df8fddbabbfa93ba49bf395bae0b6b19f7c6e1a79530553"
+  },
+  "gates/placement_gate.py": {
+    "source_member": "tools/aod4_placement_queue/placement_gate.py",
+    "source_sha256": "23f2141689e97118f6e1384ec27868c6a6b1e1a57decc990c332ab00a7549543",
+    "packaged_sha256": "23f2141689e97118f6e1384ec27868c6a6b1e1a57decc990c332ab00a7549543"
+  },
+  "gates/fair_gate.py": {
+    "source_member": "fair_train_tools/training_gate.py",
+    "source_sha256": "9054d4c261193baf9969e0a10b7e854d13a094e89cabbda1f60c441c3e17e690",
+    "packaged_sha256": "bc90ac4065be47fafc795277bfb84b4c15a305504b123e8a3345aad3bcb0df92"
+  },
+  "fair/protocol.json": {
+    "source_member": "fair_workspace_metadata/evidence/fair_protocol.json",
+    "source_sha256": "210c7e9d72656456f07ca78931282d9176a86f44047c4ef8a1b54332611c3ee2",
+    "packaged_sha256": "210c7e9d72656456f07ca78931282d9176a86f44047c4ef8a1b54332611c3ee2"
+  },
+  "gates/tests/test_primary_gate.py": {
+    "source_member": "tools/aod4_primary_queue/tests/test_primary_gate.py",
+    "source_sha256": "fafadfe4ad244b0beb60ae7e7681d4de27baec271b3329d2778be68f3965c1f8",
+    "packaged_sha256": "fafadfe4ad244b0beb60ae7e7681d4de27baec271b3329d2778be68f3965c1f8"
+  },
+  "gates/tests/test_placement_gate.py": {
+    "source_member": "tools/aod4_placement_queue/tests/test_placement_gate.py",
+    "source_sha256": "796a85113a61f713cb9932ab69978fd160d4f62396fd962afc783273a2d5043b",
+    "packaged_sha256": "796a85113a61f713cb9932ab69978fd160d4f62396fd962afc783273a2d5043b"
+  },
+  "gates/tests/test_fair_gate.py": {
+    "source_member": "fair_train_tools/tests/test_training_gate.py",
+    "source_sha256": "284103091cc0001671844cbfe81767f1b7101cec255c8c2f254858139fbf11eb",
+    "packaged_sha256": "4e6835ab1ba9613c4cca92d8ad80d37efd49b5b7caaaebcc7e9126516f4e60be"
+  }
+}

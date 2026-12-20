@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/VisDrone/VisDrone2018-DET-toolkit",
+  "commit": "005445782213e20cb91bc50a597db3dd949e749a",
+  "retrieved_date": "2026-11-13",
+  "original_use_notice": "This code library is for research purpose only, which is modified based on the PASCAL VOC [1] and MS-COCO [2] platforms.",
+  "citation": "Zhu et al., Vision Meets Drones: A Challenge; VisDrone-DET2018: The Vision Meets Drone Object Detection in Image Challenge Results",
+  "source_files_redistributed": false,
+  "redistributed_directory": null,
+  "python_translation_status": "candidate_requires_original_MATLAB_or_Octave_oracle",
+  "sha256": {
+    "README.md": "d2de211602633bdbd008f912b2d73e253a9c39970bb3823430fe6cbb6f07b562",
+    "evalDET.m": "10e88f1a8b45002bf5ca3e27cdc7fc870c59aef83ba806d74b60738cfecb2d61",
+    "utils/saveAnnoRes.m": "3210fb8fd98aed19cab61c996e0daf1dbfdb23fd5eb2fafff29afc71bb45876d",
+    "utils/dropObjectsInIgr.m": "30dee2713d76a537f5c98ec5d0804e17cfd3993d83d8a80a70b90ef9461fa4de",
+    "utils/createIntImg.m": "7ce3de4fc105be4f088cae5d1fcfc8f4383f3d7ffd4a551bf1afe711eff09f72",
+    "utils/calcAccuracy.m": "285508f54903acd75eeda346c11c8e53267e72facd648f2e22bce121d4f55d7f",
+    "utils/evalRes.m": "610f0d078f1af8d7987e360e6e88665c0290587191d5542b469a9792402f539b",
+    "utils/compOas.m": "3e5c2d473c07bf2ddbe0d902284af98ef7104c609e867b2ed59083d31f3ed2af",
+    "utils/VOCap.m": "95dd1e02c956124e777caf6f44b50b0986a2a37785bd11982ef775e696c17945"
+  },
+  "literal_behavior_notes": [
+    "evalClass is appended once for every image containing each class, including repeated indices; final mean2 therefore follows this weighting.",
+    "calcAccuracy denominates recall by numel(gtMatch), not sum(nonignored_gt).",
+    "maxDets is applied to input detection row order before per-class matching; exported predictions must have documented global score order.",
+    "dropObjectsInIgr uses 1-based inclusive ignored masks, unpadded integral images, half-away-from-zero rounding and a 0.5 ignored-area threshold.",
+    "Category 0 is used for the ignored mask; category 11 is outside the ten evaluated foreground categories.",
+    "saveAnnoRes inverts raw GT score 0/1 into ignored flags after region filtering.",
+    "VOCap uses the precision-envelope integral, not COCO 101-point interpolation."
+  ]
+}

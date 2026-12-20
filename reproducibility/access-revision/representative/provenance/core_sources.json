@@ -1,0 +1,87 @@
+[
+  {
+    "file": "core/main.py",
+    "training_source_sha256": "e89df4e0bd85aae33bff6bb423e537699ab4077b4981296ac40aa0d70ec2b3ce",
+    "candidate_sha256": "e89df4e0bd85aae33bff6bb423e537699ab4077b4981296ac40aa0d70ec2b3ce"
+  },
+  {
+    "file": "core/configs/config.py",
+    "training_source_sha256": "0a3f51c48d2c74514e59e900a7aca3a993ad5de671517ad387907c25dc14ac58",
+    "candidate_sha256": "25277439c23845d6e2856b0444971830ce6ae4ccda3eae534d8c7567f8612dbc"
+  },
+  {
+    "file": "core/models/rtdetr_lora.py",
+    "training_source_sha256": "3da266c5754635b6f65d36123b940d867a9a0efec4e788345a434ae7cb56ad07",
+    "candidate_sha256": "3da266c5754635b6f65d36123b940d867a9a0efec4e788345a434ae7cb56ad07"
+  },
+  {
+    "file": "core/models/lora.py",
+    "training_source_sha256": "262b16d1c40f67255c7da6887f513e0410341c03f6ef1e16a2853efe3fd42adc",
+    "candidate_sha256": "262b16d1c40f67255c7da6887f513e0410341c03f6ef1e16a2853efe3fd42adc"
+  },
+  {
+    "file": "core/trainers/trainer.py",
+    "training_source_sha256": "edb2c41a1ac84fc87bf89fde02ba505409238cbd2967217721c151cad8955801",
+    "candidate_sha256": "edb2c41a1ac84fc87bf89fde02ba505409238cbd2967217721c151cad8955801"
+  },
+  {
+    "file": "core/trainers/fl_server.py",
+    "training_source_sha256": "5bb0931fdc1e0669e3dbf3fde8ffe35a09303e159d4cda1624f99aa080fbc36a",
+    "candidate_sha256": "5bb0931fdc1e0669e3dbf3fde8ffe35a09303e159d4cda1624f99aa080fbc36a"
+  },
+  {
+    "file": "core/data/dataset.py",
+    "training_source_sha256": "2476e514d67792e8d3f2e4cbffd3525a4e83dc299f48e10a610aacf9caefd32c",
+    "candidate_sha256": "2476e514d67792e8d3f2e4cbffd3525a4e83dc299f48e10a610aacf9caefd32c"
+  },
+  {
+    "file": "core/utils/dataset_paths.py",
+    "training_source_sha256": "ee4c482459cd9752bf2dc202b85471a14c509c7aafb80ba30d6f5d3482a5cec3",
+    "candidate_sha256": "ee4c482459cd9752bf2dc202b85471a14c509c7aafb80ba30d6f5d3482a5cec3"
+  },
+  {
+    "file": "core/configs/__init__.py",
+    "training_source_sha256": "7ee460563b3a70f44b708ef22a5fc422ec7fa86d5f052f39ffc0df5c9bc2f2dd",
+    "candidate_sha256": "7ee460563b3a70f44b708ef22a5fc422ec7fa86d5f052f39ffc0df5c9bc2f2dd"
+  },
+  {
+    "file": "core/data/__init__.py",
+    "training_source_sha256": "740973c73eb3026f18b15abb0191797770a148c599f83562b139c1dc46f22e25",
+    "candidate_sha256": "740973c73eb3026f18b15abb0191797770a148c599f83562b139c1dc46f22e25"
+  },
+  {
+    "file": "core/data/visdrone.py",
+    "training_source_sha256": "45702f1149c0380d02d06d5db35dfc3e1e0b7820d93a0ac3ac5546a856a5b603",
+    "candidate_sha256": "45702f1149c0380d02d06d5db35dfc3e1e0b7820d93a0ac3ac5546a856a5b603"
+  },
+  {
+    "file": "core/models/__init__.py",
+    "training_source_sha256": "fd03b78f6adecdc5513bc37112b6f938009941a35ed9106c4cfca15efabde816",
+    "candidate_sha256": "fd03b78f6adecdc5513bc37112b6f938009941a35ed9106c4cfca15efabde816"
+  },
+  {
+    "file": "core/requirements.txt",
+    "training_source_sha256": "9b05fd88d5aeec0b1d368217f70d784669895e935c8edb7cd4591d26c665eea4",
+    "candidate_sha256": "9b05fd88d5aeec0b1d368217f70d784669895e935c8edb7cd4591d26c665eea4"
+  },
+  {
+    "file": "core/trainers/__init__.py",
+    "training_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "core/utils/__init__.py",
+    "training_source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "candidate_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "file": "core/utils/mia.py",
+    "training_source_sha256": "27e167280252eb3b0aca8c35fe679db8b89fba28390150578415edfc6537ccbf",
+    "candidate_sha256": "27e167280252eb3b0aca8c35fe679db8b89fba28390150578415edfc6537ccbf"
+  },
+  {
+    "file": "core/utils/visualization.py",
+    "training_source_sha256": "a71aa5649b29e4b6bb25c4bb2aff2765fd72db9ef58200ae479d1894573b24c4",
+    "candidate_sha256": "a71aa5649b29e4b6bb25c4bb2aff2765fd72db9ef58200ae479d1894573b24c4"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "protocol_id": "aod4_video_fair_ab_r8_v1",
+  "issue_id": "R2-02",
+  "aggregator": "lora_fair_rtdetr_v1",
+  "label": "LoRA-FAIR adapted to RT-DETR",
+  "planned_runs": 12,
+  "training_launch_enabled": true,
+  "validation_only": true,
+  "refinement_settings": {
+    "iterations": 1000,
+    "learning_rate": 0.01,
+    "lambda_reg": 1.0,
+    "epsilon": 1e-08
+  },
+  "refinement_seed_policy": "training_seed_plus_round_number",
+  "refinement_device": "cpu",
+  "client_weights": "local_train_image_count",
+  "initialization_rank_alpha": [
+    8,
+    16.0
+  ],
+  "inherited_primary_protocol_sha256": "85ca494c9604860fcf0158baf9253260871fbf5832b94e1eb90d5493a6abb076",
+  "GPU_acceptance_report_sha256": "4791e3071da32b060e041be9f93127a84862f7a42603bb652ac61556a65c798b",
+  "hyperparameter_selection": "source_defaults_fixed_before_training_no_validation_or_test_tuning",
+  "equal_client_validation_argmax_tie": "earliest_round",
+  "additional_test_evaluation": "separate_after_training_selection",
+  "adaptations": [
+    "sample_weighting_to_match_primary",
+    "conv_flattened_kernels",
+    "separate_fused_QKV",
+    "official_code_squared_frobenius_regularization",
+    "task_heads_exact_primary_FedAvg"
+  ],
+  "CPU_threads": 1,
+  "failure_policy": "stop_first_failure_no_automatic_retry_or_hyperparameter_change"
+}

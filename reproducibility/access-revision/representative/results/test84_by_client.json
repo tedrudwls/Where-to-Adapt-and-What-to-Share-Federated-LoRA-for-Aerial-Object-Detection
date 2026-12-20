@@ -1,0 +1,4286 @@
+[
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p42__t1042__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "169023b1abbfe71fb6186f96d68137d7568fd10299b3fa1cf066ea45a70d974e",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38965395063129205,
+        "AP50": 0.7359119678306223,
+        "AP75": 0.3718607704343885
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4500527798108035,
+        "AP50": 0.65485203255172,
+        "AP75": 0.5095276078819996
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3143070435434888,
+        "AP50": 0.6836626096819849,
+        "AP75": 0.2641709418641961
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.40345605315432087,
+        "AP50": 0.7190805303340981,
+        "AP75": 0.40753078461804065
+      },
+      {
+        "client_id": 1,
+        "AP": 0.40345605315432087,
+        "AP50": 0.7190805303340981,
+        "AP75": 0.40753078461804065
+      },
+      {
+        "client_id": 2,
+        "AP": 0.40345605315432087,
+        "AP50": 0.7190805303340981,
+        "AP75": 0.40753078461804065
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p42__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "232c61f98cdfb838dde88da3e65d5c6547aa0044ed79f7d7c6f63bd94e4924fa",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3868204448183092,
+        "AP50": 0.7345366437196825,
+        "AP75": 0.34593884041976075
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4656407562658069,
+        "AP50": 0.6440027515876773,
+        "AP75": 0.5427638863870239
+      },
+      {
+        "client_id": 2,
+        "AP": 0.28912254356340067,
+        "AP50": 0.6494064102318745,
+        "AP75": 0.23154190708410693
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3988305810190737,
+        "AP50": 0.7078711992959721,
+        "AP75": 0.3974657408230791
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3988305810190737,
+        "AP50": 0.7078711992959721,
+        "AP75": 0.3974657408230791
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3988305810190737,
+        "AP50": 0.7078711992959721,
+        "AP75": 0.3974657408230791
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p42__t1042__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "819ce9d985b8cd51b9c9547080e21d8be5ffec702713414546d4870277a24701",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.31100246189667724,
+        "AP50": 0.6268712308272879,
+        "AP75": 0.269790435992319
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45533796632639334,
+        "AP50": 0.6636824492477711,
+        "AP75": 0.5351633244583281
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26625056885394355,
+        "AP50": 0.6243801056168572,
+        "AP75": 0.17617033136831423
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3393642123601479,
+        "AP50": 0.6295588008002702,
+        "AP75": 0.3342417136165606
+      },
+      {
+        "client_id": 1,
+        "AP": 0.36886661535466947,
+        "AP50": 0.6844738550518951,
+        "AP75": 0.36020980433657024
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2771121142998895,
+        "AP50": 0.5295486177642109,
+        "AP75": 0.243458094574262
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p42__t1042__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "db8f8e41e3a3ed0be47884253c8dd2ebdd62926bf9db1ce69a51a9e8b2f16aa4",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3362414410099422,
+        "AP50": 0.6600709746071234,
+        "AP75": 0.2884259841754263
+      },
+      {
+        "client_id": 1,
+        "AP": 0.46178394604886763,
+        "AP50": 0.6594580031584891,
+        "AP75": 0.5238557181365484
+      },
+      {
+        "client_id": 2,
+        "AP": 0.23908527553999762,
+        "AP50": 0.5650029267708516,
+        "AP75": 0.18020572057497328
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37264331529114375,
+        "AP50": 0.6806973412683248,
+        "AP75": 0.3681598960463078
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3614257208256052,
+        "AP50": 0.6542084946939829,
+        "AP75": 0.3460748991227707
+      },
+      {
+        "client_id": 2,
+        "AP": 0.34492596267144027,
+        "AP50": 0.639238485201219,
+        "AP75": 0.32476202205127813
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p42__t1043__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "e9c4acf6980e18d7c4322d961cfe7161604254ff7d477f2028977fe714435253",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.40062729715732426,
+        "AP50": 0.7581500069182896,
+        "AP75": 0.37350416651461316
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4437851811807304,
+        "AP50": 0.6360651327871965,
+        "AP75": 0.5201714316835037
+      },
+      {
+        "client_id": 2,
+        "AP": 0.31345430732981133,
+        "AP50": 0.695686247182341,
+        "AP75": 0.25923305826221177
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.40112477681990627,
+        "AP50": 0.7160282876599223,
+        "AP75": 0.40396622863174225
+      },
+      {
+        "client_id": 1,
+        "AP": 0.40112477681990627,
+        "AP50": 0.7160282876599223,
+        "AP75": 0.40396622863174225
+      },
+      {
+        "client_id": 2,
+        "AP": 0.40112477681990627,
+        "AP50": 0.7160282876599223,
+        "AP75": 0.40396622863174225
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p42__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 8,
+    "checkpoint_sha256": "5bda6b5553c101b059d67ba4699fde397d9a781684d585498b6433e3f70a2164",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.36964781751172937,
+        "AP50": 0.684868198188022,
+        "AP75": 0.361501674640703
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4561313631299301,
+        "AP50": 0.6414515902551907,
+        "AP75": 0.5325111046564155
+      },
+      {
+        "client_id": 2,
+        "AP": 0.28243247206304123,
+        "AP50": 0.5985181246648381,
+        "AP75": 0.22335767900163678
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3788628699902573,
+        "AP50": 0.66285141129929,
+        "AP75": 0.38604530476193577
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3788628699902573,
+        "AP50": 0.66285141129929,
+        "AP75": 0.38604530476193577
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3788628699902573,
+        "AP50": 0.66285141129929,
+        "AP75": 0.38604530476193577
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p42__t1043__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "8d17f9edc20401938436570d2752040d19ac0d6d659a35ab87f0a1f30c5710bf",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3033448979085419,
+        "AP50": 0.6022222279917142,
+        "AP75": 0.2711466812657497
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4289552352539399,
+        "AP50": 0.6571325066312546,
+        "AP75": 0.48746380364602826
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27155184182569114,
+        "AP50": 0.6641458500108586,
+        "AP75": 0.197785299009788
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3340372412487781,
+        "AP50": 0.5882744254946426,
+        "AP75": 0.3414375694683688
+      },
+      {
+        "client_id": 1,
+        "AP": 0.34180664300576724,
+        "AP50": 0.6354481512131847,
+        "AP75": 0.33029653480907345
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24993676961698075,
+        "AP50": 0.48357719959681905,
+        "AP75": 0.219283599794627
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p42__t1043__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "0ddf3e790ceabbf61b1d35a081ebdc33e26cd2c141160e659161c773c01b85e8",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.34817760224225536,
+        "AP50": 0.6587741024370355,
+        "AP75": 0.3036370011391557
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45191809286412693,
+        "AP50": 0.6587104899259704,
+        "AP75": 0.507647768737996
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2556903642684237,
+        "AP50": 0.5707986640725503,
+        "AP75": 0.2134492565335417
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3624284955236302,
+        "AP50": 0.6339107557447601,
+        "AP75": 0.36392916438801237
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37617222464231503,
+        "AP50": 0.6857931922310017,
+        "AP75": 0.3631837418178481
+      },
+      {
+        "client_id": 2,
+        "AP": 0.34284666883548953,
+        "AP50": 0.6164664086937951,
+        "AP75": 0.3421164946765154
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p43__t1042__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "f70107e7ca68d38529764017d64482af591e8332e349e606d62a704e62b9fc91",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3763673833281412,
+        "AP50": 0.7271666663354804,
+        "AP75": 0.3379875317776833
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44833654094880054,
+        "AP50": 0.632673251097783,
+        "AP75": 0.5173814469823578
+      },
+      {
+        "client_id": 2,
+        "AP": 0.29224143744553227,
+        "AP50": 0.6727430865515318,
+        "AP75": 0.22416774058627464
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3881877796936147,
+        "AP50": 0.6947765332852893,
+        "AP75": 0.3853748540625663
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3881877796936147,
+        "AP50": 0.6947765332852893,
+        "AP75": 0.3853748540625663
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3881877796936147,
+        "AP50": 0.6947765332852893,
+        "AP75": 0.3853748540625663
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p43__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "b58fe3640908149dff55c0cb2f16331f836d9aa6d3ffae198417cbad13b90948",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.388543679831952,
+        "AP50": 0.7495955580739369,
+        "AP75": 0.3470651511693247
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4563635849670054,
+        "AP50": 0.6348249874299935,
+        "AP75": 0.5295557544317147
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26390606203076633,
+        "AP50": 0.5835489839641863,
+        "AP75": 0.19833288469320065
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3889765577208787,
+        "AP50": 0.6959665274372397,
+        "AP75": 0.3835150529752305
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3889765577208787,
+        "AP50": 0.6959665274372397,
+        "AP75": 0.3835150529752305
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3889765577208787,
+        "AP50": 0.6959665274372397,
+        "AP75": 0.3835150529752305
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p43__t1042__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "6d26e1f7bf65550eaf7bca43241d51cb68c14189011f9168a3a4c94364b740c5",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3708793687911286,
+        "AP50": 0.7156073172136279,
+        "AP75": 0.3240769857401894
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3249362396039624,
+        "AP50": 0.45366373545393335,
+        "AP75": 0.3652285381080393
+      },
+      {
+        "client_id": 2,
+        "AP": 0.25639742635355417,
+        "AP50": 0.5781116648778588,
+        "AP75": 0.18202143842682342
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3531619338757427,
+        "AP50": 0.6441829247287568,
+        "AP75": 0.3399221806857122
+      },
+      {
+        "client_id": 1,
+        "AP": 0.24569517104451122,
+        "AP50": 0.4666800139623597,
+        "AP75": 0.21872300949383033
+      },
+      {
+        "client_id": 2,
+        "AP": 0.34760604555874963,
+        "AP50": 0.6290662533754922,
+        "AP75": 0.3344760019924117
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p43__t1042__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "034592045d7e206229bf58d31af46da71e5fb3ad0191859792966731c9fa4208",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3584987343635792,
+        "AP50": 0.7141313340541225,
+        "AP75": 0.3027287870875397
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44921847414150334,
+        "AP50": 0.6342316866859389,
+        "AP75": 0.5178689824718342
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24908659366429156,
+        "AP50": 0.5517120762194638,
+        "AP75": 0.20719158663813464
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.365970945456389,
+        "AP50": 0.6730573663094614,
+        "AP75": 0.34802207207657576
+      },
+      {
+        "client_id": 1,
+        "AP": 0.35773398780109017,
+        "AP50": 0.6546422463739487,
+        "AP75": 0.34876783856621907
+      },
+      {
+        "client_id": 2,
+        "AP": 0.35589328956858274,
+        "AP50": 0.6348219372286058,
+        "AP75": 0.3574145830145027
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p43__t1043__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "cf022f82758b8b0aa0105fb25f183a002cc14a61d3cdd7e33ef456f43ecdc276",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3941758687024801,
+        "AP50": 0.7426014206566163,
+        "AP75": 0.36111517885351757
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4508454040534529,
+        "AP50": 0.624136778482909,
+        "AP75": 0.5278571024384179
+      },
+      {
+        "client_id": 2,
+        "AP": 0.30594729286177136,
+        "AP50": 0.7267347335932008,
+        "AP75": 0.24124091315853918
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3970610677197136,
+        "AP50": 0.7055010418676864,
+        "AP75": 0.4016328598359006
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3970610677197136,
+        "AP50": 0.7055010418676864,
+        "AP75": 0.4016328598359006
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3970610677197136,
+        "AP50": 0.7055010418676864,
+        "AP75": 0.4016328598359006
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p43__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 8,
+    "checkpoint_sha256": "b6b94f6e851882b3dd0a0b4de9c39dad7362eaa6aa618e5337e9858824775828",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.37390512334264303,
+        "AP50": 0.7184907980994473,
+        "AP75": 0.3324049362324205
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4713097334982203,
+        "AP50": 0.6542538204314743,
+        "AP75": 0.5677485479845602
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27588911795537996,
+        "AP50": 0.5859220995453781,
+        "AP75": 0.22057411053425657
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.38354419111194205,
+        "AP50": 0.67545989385389,
+        "AP75": 0.3858921427639331
+      },
+      {
+        "client_id": 1,
+        "AP": 0.38354419111194205,
+        "AP50": 0.67545989385389,
+        "AP75": 0.3858921427639331
+      },
+      {
+        "client_id": 2,
+        "AP": 0.38354419111194205,
+        "AP50": 0.67545989385389,
+        "AP75": 0.3858921427639331
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p43__t1043__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "7714b6e3f916dcabad11c58535f19979ad9c9d5cb2d61ffdef72b81831b8dc13",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3455100272094592,
+        "AP50": 0.6849839261824481,
+        "AP75": 0.30915041669468435
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4018906729671786,
+        "AP50": 0.566924572825393,
+        "AP75": 0.4660225164620199
+      },
+      {
+        "client_id": 2,
+        "AP": 0.21897311779131307,
+        "AP50": 0.5176896439463445,
+        "AP75": 0.1562065479009916
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3350006024878283,
+        "AP50": 0.6167017367961847,
+        "AP75": 0.3191215297091028
+      },
+      {
+        "client_id": 1,
+        "AP": 0.29173519528155706,
+        "AP50": 0.5464861767773865,
+        "AP75": 0.2764630100533793
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3411947889948975,
+        "AP50": 0.6167758250501576,
+        "AP75": 0.3432592573541963
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p43__t1043__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "f191c5fa06e5f840e863ef2cb9d355b66ed51605c0bc3fd7b32f2b7f47d24060",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.36825361302284054,
+        "AP50": 0.6998676351065702,
+        "AP75": 0.3467457656529511
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4572944809723386,
+        "AP50": 0.6447356414485212,
+        "AP75": 0.5375484527530263
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24270248295395508,
+        "AP50": 0.5549780911267199,
+        "AP75": 0.1837538422076579
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.36307618418757726,
+        "AP50": 0.6570070615146603,
+        "AP75": 0.3603746072214602
+      },
+      {
+        "client_id": 1,
+        "AP": 0.35433928289561256,
+        "AP50": 0.6521354337731708,
+        "AP75": 0.333387872599594
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3650811730997354,
+        "AP50": 0.6581114603337919,
+        "AP75": 0.361839250819242
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p44__t1042__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 5,
+    "checkpoint_sha256": "04e0b3e5ecd503714dd51f82c1ff6273eb195a92672b8593cfb824e7ca86199e",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3903242652280593,
+        "AP50": 0.7361313898472485,
+        "AP75": 0.366682112490056
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45824865920734964,
+        "AP50": 0.6636898623860907,
+        "AP75": 0.5217664201621892
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3104670661779799,
+        "AP50": 0.6912719587942877,
+        "AP75": 0.2627244198442839
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.40120206735969066,
+        "AP50": 0.7135449082673111,
+        "AP75": 0.40445846350615156
+      },
+      {
+        "client_id": 1,
+        "AP": 0.40120206735969066,
+        "AP50": 0.7135449082673111,
+        "AP75": 0.40445846350615156
+      },
+      {
+        "client_id": 2,
+        "AP": 0.40120206735969066,
+        "AP50": 0.7135449082673111,
+        "AP75": 0.40445846350615156
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p44__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "ba76e121a68f346d3bbb5964531e4b2cdd60051ee23ea02e01f9b527a02c8a12",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.4035683549846672,
+        "AP50": 0.7456151555426301,
+        "AP75": 0.3920631473523908
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4635154374066728,
+        "AP50": 0.635837198255733,
+        "AP75": 0.5462892194214736
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27213034490676236,
+        "AP50": 0.6006838372810116,
+        "AP75": 0.21763738386880974
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3936332791710594,
+        "AP50": 0.6890752810827192,
+        "AP75": 0.4002265907427845
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3936332791710594,
+        "AP50": 0.6890752810827192,
+        "AP75": 0.4002265907427845
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3936332791710594,
+        "AP50": 0.6890752810827192,
+        "AP75": 0.4002265907427845
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p44__t1042__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "ff2e74ed85df49c9ef8466360a06a5ca59bfb15156f25e58e2924cd9bffeeecb",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.22577313466550253,
+        "AP50": 0.4544525298824263,
+        "AP75": 0.19103822266406828
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4660967346845669,
+        "AP50": 0.6791688898724095,
+        "AP75": 0.5300254368094398
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24799173808812944,
+        "AP50": 0.5860030896455,
+        "AP75": 0.1710084849208266
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.30399191580900387,
+        "AP50": 0.5538728092652472,
+        "AP75": 0.29106156476078193
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37564654134810976,
+        "AP50": 0.6728587667423742,
+        "AP75": 0.3612551366384398
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3599912860482373,
+        "AP50": 0.6582336714609331,
+        "AP75": 0.3462686151786594
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p44__t1042__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 5,
+    "checkpoint_sha256": "ba9aa18d47fc2af99eab04fb38d52b8ba31de35fbd9d383afd042e6186ee0798",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.26971516978126564,
+        "AP50": 0.5387001205677922,
+        "AP75": 0.23240692631792254
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45752012166529177,
+        "AP50": 0.6526505010442785,
+        "AP75": 0.5312927103594215
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24172343867028018,
+        "AP50": 0.5352676067199529,
+        "AP75": 0.19298925986177634
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.30542224216748043,
+        "AP50": 0.5674378032149129,
+        "AP75": 0.28661542410659924
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37381054828177673,
+        "AP50": 0.6767056050369891,
+        "AP75": 0.36442790196664815
+      },
+      {
+        "client_id": 2,
+        "AP": 0.35644299596662327,
+        "AP50": 0.6468678848013669,
+        "AP75": 0.3562560464384178
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "group_random_reference__p44__t1043__full_ft",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 5,
+    "checkpoint_sha256": "69f41ab9a2a1f9cab67f1bea405d3bc8e57745a4db40f7c5c9382853009a148d",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.4120015317669412,
+        "AP50": 0.7751770831800212,
+        "AP75": 0.38913516734819975
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4544998844678155,
+        "AP50": 0.6384769650798361,
+        "AP75": 0.530994373502891
+      },
+      {
+        "client_id": 2,
+        "AP": 0.31907050028676326,
+        "AP50": 0.7121936143614865,
+        "AP75": 0.2549896151400863
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.411861874984521,
+        "AP50": 0.727670778515942,
+        "AP75": 0.4157769190684557
+      },
+      {
+        "client_id": 1,
+        "AP": 0.411861874984521,
+        "AP50": 0.727670778515942,
+        "AP75": 0.4157769190684557
+      },
+      {
+        "client_id": 2,
+        "AP": 0.411861874984521,
+        "AP50": 0.727670778515942,
+        "AP75": 0.4157769190684557
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "group_random_reference__p44__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 6,
+    "checkpoint_sha256": "3ce0f47ad6b66ef7ae5b56b90fe81df36192425392de51d5659038880844722c",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3772233260878445,
+        "AP50": 0.69907968059855,
+        "AP75": 0.36884541510208885
+      },
+      {
+        "client_id": 1,
+        "AP": 0.46157613263114944,
+        "AP50": 0.6357574148077366,
+        "AP75": 0.5392538836935709
+      },
+      {
+        "client_id": 2,
+        "AP": 0.28063848640862166,
+        "AP50": 0.6248031529024076,
+        "AP75": 0.21627035021524582
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3875676542750172,
+        "AP50": 0.6828733801764051,
+        "AP75": 0.3912050750000836
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3875676542750172,
+        "AP50": 0.6828733801764051,
+        "AP75": 0.3912050750000836
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3875676542750172,
+        "AP50": 0.6828733801764051,
+        "AP75": 0.3912050750000836
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "group_random_reference__p44__t1043__fedsa_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 1,
+    "checkpoint_sha256": "f1c4e741b88ed548954598ba82b2e19a106ca639e8f774f3c037c273142a5bf3",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.20145628097009224,
+        "AP50": 0.40817772218937,
+        "AP75": 0.16089579297221782
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4405948733592383,
+        "AP50": 0.655970153302468,
+        "AP75": 0.4982629491936566
+      },
+      {
+        "client_id": 2,
+        "AP": 0.212622779059705,
+        "AP50": 0.5050220851417111,
+        "AP75": 0.15210666980928172
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.2296505216723259,
+        "AP50": 0.444176810085348,
+        "AP75": 0.19897455771606917
+      },
+      {
+        "client_id": 1,
+        "AP": 0.33696838282330593,
+        "AP50": 0.6328415359614328,
+        "AP75": 0.3123481725082866
+      },
+      {
+        "client_id": 2,
+        "AP": 0.32551381271977287,
+        "AP50": 0.5942347820795448,
+        "AP75": 0.3163935873416516
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "group_random_reference__p44__t1043__fixed_share_b_lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "a988ca18fe9d35e4f27c86586d6b701ae13bb54d374c8c6b4745826a59f847dd",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3392488860033561,
+        "AP50": 0.6345989251075163,
+        "AP75": 0.321829287660258
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4541290105244199,
+        "AP50": 0.6369069470880317,
+        "AP75": 0.5444769780280526
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2594737511000035,
+        "AP50": 0.5730992839291109,
+        "AP75": 0.18901952328005156
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.36777273601388105,
+        "AP50": 0.6516587470453449,
+        "AP75": 0.36407190588406696
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3840009654020883,
+        "AP50": 0.6765473330928069,
+        "AP75": 0.3940558770156108
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3628212588754922,
+        "AP50": 0.6613621445927644,
+        "AP75": 0.3462953148052332
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1042__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 12,
+    "checkpoint_sha256": "550ec98d27b87049d711d7f163bb81dedf67c5b70e737fb5937421d992607d4b",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3909675244809053,
+        "AP50": 0.7448610252988535,
+        "AP75": 0.36267043143969807
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4577609997013951,
+        "AP50": 0.6481983271604627,
+        "AP75": 0.5243246395779002
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2850348542659039,
+        "AP50": 0.6477831685899484,
+        "AP75": 0.24415851360118565
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.39581756057252987,
+        "AP50": 0.7031625465063587,
+        "AP75": 0.4009181202256283
+      },
+      {
+        "client_id": 1,
+        "AP": 0.39581756057252987,
+        "AP50": 0.7031625465063587,
+        "AP75": 0.4009181202256283
+      },
+      {
+        "client_id": 2,
+        "AP": 0.39581756057252987,
+        "AP50": 0.7031625465063587,
+        "AP75": 0.4009181202256283
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 10,
+    "checkpoint_sha256": "bf1dea54391b689d3810f9febd8f445f5862d93657a9d82437e78651e7b681ea",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3968709080569711,
+        "AP50": 0.7501781796529308,
+        "AP75": 0.38593689793991715
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4532871368978425,
+        "AP50": 0.6222112914171871,
+        "AP75": 0.5366317411807576
+      },
+      {
+        "client_id": 2,
+        "AP": 0.29533198567308694,
+        "AP50": 0.6907982273017905,
+        "AP75": 0.21971120036747024
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3990145224519658,
+        "AP50": 0.7048883148984242,
+        "AP75": 0.4100490485270994
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3990145224519658,
+        "AP50": 0.7048883148984242,
+        "AP75": 0.4100490485270994
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3990145224519658,
+        "AP50": 0.7048883148984242,
+        "AP75": 0.4100490485270994
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1042__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "1cec04a250c007724aec5f09595e6198e3bc4d7fc62c25b3f94aa6990014a6cd",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.17462808809349578,
+        "AP50": 0.32998474912784403,
+        "AP75": 0.15991756344745675
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3909171877017692,
+        "AP50": 0.5517246524950623,
+        "AP75": 0.43505000329426846
+      },
+      {
+        "client_id": 2,
+        "AP": 0.18597866159496562,
+        "AP50": 0.4326161258035845,
+        "AP75": 0.1309072717684235
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.1686749182963136,
+        "AP50": 0.2971088105492224,
+        "AP75": 0.18419335911830895
+      },
+      {
+        "client_id": 1,
+        "AP": 0.22676316779599642,
+        "AP50": 0.38335925237982227,
+        "AP75": 0.23465777205187546
+      },
+      {
+        "client_id": 2,
+        "AP": 0.15486753318858973,
+        "AP50": 0.3321950345250523,
+        "AP75": 0.12517597572767036
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1042__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "c148d3d393ba2ed3c971489deaa54ae9178a4f3ca3374542546403d5d3f09f7b",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.24755169161123414,
+        "AP50": 0.4711058941865154,
+        "AP75": 0.21890378125805274
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44433691787367263,
+        "AP50": 0.6461913304266194,
+        "AP75": 0.5114637103434954
+      },
+      {
+        "client_id": 2,
+        "AP": 0.23999698278364456,
+        "AP50": 0.542479251446185,
+        "AP75": 0.16169275308003017
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.26776097973593893,
+        "AP50": 0.4676975990088762,
+        "AP75": 0.27037950250912113
+      },
+      {
+        "client_id": 1,
+        "AP": 0.34193643124237605,
+        "AP50": 0.6243233948539535,
+        "AP75": 0.3385380014419183
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3484771533675611,
+        "AP50": 0.6182514535886398,
+        "AP75": 0.34142510554426725
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1043__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 15,
+    "checkpoint_sha256": "0fa0c691fc0de45856a2120b8a5b27d06b921efa970ac5fd0033522055d7b5e6",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.39638375952456417,
+        "AP50": 0.7570348649265011,
+        "AP75": 0.3612313130482295
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4584790667450315,
+        "AP50": 0.6467719478300125,
+        "AP75": 0.5211386102193034
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2858979375544719,
+        "AP50": 0.6616572604787867,
+        "AP75": 0.22552980769366973
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3983116665042356,
+        "AP50": 0.7138479556620188,
+        "AP75": 0.3939214327353493
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3983116665042356,
+        "AP50": 0.7138479556620188,
+        "AP75": 0.3939214327353493
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3983116665042356,
+        "AP50": 0.7138479556620188,
+        "AP75": 0.3939214327353493
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "4d349b9fcc3b23c312d2947c139cf93a809dc6556c751ddcb694ab728b52f133",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38709876105091534,
+        "AP50": 0.7215366045077616,
+        "AP75": 0.37186876753321785
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4508989158761166,
+        "AP50": 0.6512468118346024,
+        "AP75": 0.5203889383565884
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2409794133115694,
+        "AP50": 0.5641737491375223,
+        "AP75": 0.18508215139103565
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37404551200852526,
+        "AP50": 0.6725491113647771,
+        "AP75": 0.3778808594331048
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37404551200852526,
+        "AP50": 0.6725491113647771,
+        "AP75": 0.3778808594331048
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37404551200852526,
+        "AP50": 0.6725491113647771,
+        "AP75": 0.3778808594331048
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1043__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "f1639b1adb3a5f1bd2b16d47ee1d1d2cf846e5ea8c4bb8bcb8cc190ed81752df",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.11705690281053487,
+        "AP50": 0.2593927240831328,
+        "AP75": 0.08765700651652497
+      },
+      {
+        "client_id": 1,
+        "AP": 0.36126407512018754,
+        "AP50": 0.5142729864446368,
+        "AP75": 0.3980288308951761
+      },
+      {
+        "client_id": 2,
+        "AP": 0.18655382756119454,
+        "AP50": 0.4429699947131285,
+        "AP75": 0.12766444438128283
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.12433570171028127,
+        "AP50": 0.23873657039216248,
+        "AP75": 0.1268566641003283
+      },
+      {
+        "client_id": 1,
+        "AP": 0.21420057981056634,
+        "AP50": 0.3724690257500264,
+        "AP75": 0.216440412958012
+      },
+      {
+        "client_id": 2,
+        "AP": 0.18048584032483975,
+        "AP50": 0.359319384603089,
+        "AP75": 0.14678918754447032
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p42__t1043__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "e541482507f0bce03b1cec737ce765ac02eb2c7744bba8efd1ba341956c73a10",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.2621581339803238,
+        "AP50": 0.5096990204828254,
+        "AP75": 0.22311627980695067
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4261025442549622,
+        "AP50": 0.6132478714662496,
+        "AP75": 0.48422124516447396
+      },
+      {
+        "client_id": 2,
+        "AP": 0.23053694125876567,
+        "AP50": 0.5507570853281729,
+        "AP75": 0.15566313395761605
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.26039626657551435,
+        "AP50": 0.4545723506492243,
+        "AP75": 0.262206242051104
+      },
+      {
+        "client_id": 1,
+        "AP": 0.2746995005159823,
+        "AP50": 0.4898742981740164,
+        "AP75": 0.2738573793988941
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3341093792507833,
+        "AP50": 0.6170746216284502,
+        "AP75": 0.31307652189201784
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1042__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "79eeb4a36d48e8add5f96a1d4185db97cd05e29e6bbb94dcd5a7fb76214ef318",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3902293809864341,
+        "AP50": 0.7476367000760599,
+        "AP75": 0.36770306630776417
+      },
+      {
+        "client_id": 1,
+        "AP": 0.446437926688214,
+        "AP50": 0.6216059608508224,
+        "AP75": 0.5270112266213886
+      },
+      {
+        "client_id": 2,
+        "AP": 0.25797054397646796,
+        "AP50": 0.6192096865052974,
+        "AP75": 0.1916028038162237
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3778860050471648,
+        "AP50": 0.6792165444400649,
+        "AP75": 0.38371480046786943
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3778860050471648,
+        "AP50": 0.6792165444400649,
+        "AP75": 0.38371480046786943
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3778860050471648,
+        "AP50": 0.6792165444400649,
+        "AP75": 0.38371480046786943
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "e51f3dccc06761959e2a062e3be8070095ba540063343a6995f15df95d1f9caa",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3887265762090105,
+        "AP50": 0.738244401450316,
+        "AP75": 0.3500006608044157
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45612861654898323,
+        "AP50": 0.6221689271119566,
+        "AP75": 0.5467496635633013
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26807824476150766,
+        "AP50": 0.6188199747247205,
+        "AP75": 0.20385528393180746
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3846318452582473,
+        "AP50": 0.6819025998459486,
+        "AP75": 0.38270480724659767
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3846318452582473,
+        "AP50": 0.6819025998459486,
+        "AP75": 0.38270480724659767
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3846318452582473,
+        "AP50": 0.6819025998459486,
+        "AP75": 0.38270480724659767
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1042__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "d93466c09b5a69c3db05afdfc3eca3479658dc6b99e77f5c76928bbd90342bf5",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.2168619407462434,
+        "AP50": 0.4289777831573947,
+        "AP75": 0.17805662880499726
+      },
+      {
+        "client_id": 1,
+        "AP": 0.15794553748395615,
+        "AP50": 0.24284320582081256,
+        "AP75": 0.19104868204620096
+      },
+      {
+        "client_id": 2,
+        "AP": 0.14182239288160337,
+        "AP50": 0.3244142608119934,
+        "AP75": 0.10520430177510562
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.2850825978957598,
+        "AP50": 0.4842437400533848,
+        "AP75": 0.2891676152619677
+      },
+      {
+        "client_id": 1,
+        "AP": 0.15598423583724183,
+        "AP50": 0.3173874128536659,
+        "AP75": 0.13087987071444077
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2709672037180763,
+        "AP50": 0.478375305186534,
+        "AP75": 0.28041987932913603
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1042__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "96075f875663ececd2cb157fd7961000ae4baedab722da9467e16308f95063d4",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.26787350785338815,
+        "AP50": 0.5113945005715373,
+        "AP75": 0.24772162397774283
+      },
+      {
+        "client_id": 1,
+        "AP": 0.24223525935225626,
+        "AP50": 0.3667140553927778,
+        "AP75": 0.24849261549521806
+      },
+      {
+        "client_id": 2,
+        "AP": 0.17672192231466832,
+        "AP50": 0.43397106042729444,
+        "AP75": 0.12753348436962383
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.31836232101001727,
+        "AP50": 0.5713561882021112,
+        "AP75": 0.3183845603076105
+      },
+      {
+        "client_id": 1,
+        "AP": 0.2101841401997997,
+        "AP50": 0.44904295537136857,
+        "AP75": 0.1670810809153231
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2591693356748117,
+        "AP50": 0.45054234856814585,
+        "AP75": 0.26490621994584007
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1043__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 6,
+    "checkpoint_sha256": "b92c1be1f09ec627daaf977445e819dc6b0e82daf61758970819486e4cd5bd49",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3542873023571226,
+        "AP50": 0.7075426397329685,
+        "AP75": 0.31800922578225443
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4320636037470452,
+        "AP50": 0.6065727616273517,
+        "AP75": 0.5085849109468941
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2768417938606051,
+        "AP50": 0.6467368511626528,
+        "AP75": 0.23122229137298034
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3621196609258371,
+        "AP50": 0.6572737831811595,
+        "AP75": 0.3686616140496324
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3621196609258371,
+        "AP50": 0.6572737831811595,
+        "AP75": 0.3686616140496324
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3621196609258371,
+        "AP50": 0.6572737831811595,
+        "AP75": 0.3686616140496324
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "6057af0722c69043ee85a8a742262a0521fd6d738b8be5946ea116ef0be8e98d",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3460637653873916,
+        "AP50": 0.6678658782494514,
+        "AP75": 0.32391869541149665
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45312920829156356,
+        "AP50": 0.6232559542683578,
+        "AP75": 0.527592598738124
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2780882648660711,
+        "AP50": 0.6507654553695353,
+        "AP75": 0.2090114619553625
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.36412055672923394,
+        "AP50": 0.651909178687514,
+        "AP75": 0.3630379857942991
+      },
+      {
+        "client_id": 1,
+        "AP": 0.36412055672923394,
+        "AP50": 0.651909178687514,
+        "AP75": 0.3630379857942991
+      },
+      {
+        "client_id": 2,
+        "AP": 0.36412055672923394,
+        "AP50": 0.651909178687514,
+        "AP75": 0.3630379857942991
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1043__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "5e458f514f44b18907d11a79dc3d6abf713a3b2047f59a12018666b2bebb2131",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.1831157908614764,
+        "AP50": 0.3622956977040267,
+        "AP75": 0.15591596412199304
+      },
+      {
+        "client_id": 1,
+        "AP": 0.21036414528782177,
+        "AP50": 0.3410494731783405,
+        "AP75": 0.23812962131687188
+      },
+      {
+        "client_id": 2,
+        "AP": 0.10789196972292212,
+        "AP50": 0.2720182470936619,
+        "AP75": 0.07882626015739583
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.24081117030225424,
+        "AP50": 0.4170905906333067,
+        "AP75": 0.24029808894365629
+      },
+      {
+        "client_id": 1,
+        "AP": 0.16194423056750112,
+        "AP50": 0.33765435145672257,
+        "AP75": 0.14628385833474436
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2498838713440575,
+        "AP50": 0.43856751706276176,
+        "AP75": 0.2564482534240308
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p43__t1043__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "dfe424ab11fa6c6104e862ba775d3a14676958576d1dbb868993ae9b90429c5d",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.25766769651355503,
+        "AP50": 0.5303237566236689,
+        "AP75": 0.2120914601774584
+      },
+      {
+        "client_id": 1,
+        "AP": 0.42267550024247835,
+        "AP50": 0.6095432098149611,
+        "AP75": 0.4791085828276361
+      },
+      {
+        "client_id": 2,
+        "AP": 0.18898899890971943,
+        "AP50": 0.4084043669079192,
+        "AP75": 0.16120787711250245
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3144194374004977,
+        "AP50": 0.5753582813013007,
+        "AP75": 0.30829453006754565
+      },
+      {
+        "client_id": 1,
+        "AP": 0.316002301793404,
+        "AP50": 0.5759129850451234,
+        "AP75": 0.2987894970173969
+      },
+      {
+        "client_id": 2,
+        "AP": 0.28580734278340525,
+        "AP50": 0.5024455907926096,
+        "AP75": 0.2873856474037866
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1042__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 4,
+    "checkpoint_sha256": "ea58e6678050d96f9f496550c1c086c29e229ffbdf2276a3aa3cbad58b6f1e81",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3481965061850798,
+        "AP50": 0.6651291522677695,
+        "AP75": 0.32192869858761497
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4600985689214728,
+        "AP50": 0.6580741443802387,
+        "AP75": 0.530106080050723
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2506172513341193,
+        "AP50": 0.5841697633418289,
+        "AP75": 0.2144167578714098
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.36603668395598526,
+        "AP50": 0.6445181338256156,
+        "AP75": 0.37780446887456726
+      },
+      {
+        "client_id": 1,
+        "AP": 0.36603668395598526,
+        "AP50": 0.6445181338256156,
+        "AP75": 0.37780446887456726
+      },
+      {
+        "client_id": 2,
+        "AP": 0.36603668395598526,
+        "AP50": 0.6445181338256156,
+        "AP75": 0.37780446887456726
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 11,
+    "checkpoint_sha256": "d472d97522e1c079b2c7ba70b6931e67e26736a050e2c8f1ba03954870e97796",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.33500616993625976,
+        "AP50": 0.6415761859883516,
+        "AP75": 0.3215804732070491
+      },
+      {
+        "client_id": 1,
+        "AP": 0.46347326480131096,
+        "AP50": 0.626617668561095,
+        "AP75": 0.5513003790066637
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24757371601856448,
+        "AP50": 0.5991769598815545,
+        "AP75": 0.18174184243848135
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3536594715570647,
+        "AP50": 0.621296384823282,
+        "AP75": 0.3659524616005294
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3536594715570647,
+        "AP50": 0.621296384823282,
+        "AP75": 0.3659524616005294
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3536594715570647,
+        "AP50": 0.621296384823282,
+        "AP75": 0.3659524616005294
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1042__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "929e912b3a3fd01d8db33425b1160b0f76cfba18a295f026b9ab67af40977953",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.054753690058757035,
+        "AP50": 0.12841632500216443,
+        "AP75": 0.03126196663362341
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45583685000857005,
+        "AP50": 0.6395736950241283,
+        "AP75": 0.538331791045627
+      },
+      {
+        "client_id": 2,
+        "AP": 0.1636780139629195,
+        "AP50": 0.3976236495490734,
+        "AP75": 0.11220183814119986
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.04959034792676992,
+        "AP50": 0.10976382980969539,
+        "AP75": 0.039282378066025234
+      },
+      {
+        "client_id": 1,
+        "AP": 0.32005146208895696,
+        "AP50": 0.5450010124073148,
+        "AP75": 0.34145078452171357
+      },
+      {
+        "client_id": 2,
+        "AP": 0.22036649165489255,
+        "AP50": 0.39091635973849154,
+        "AP75": 0.22978338487019495
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1042__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "primary",
+    "selected_round": 3,
+    "checkpoint_sha256": "d3bd108e04af10987bf3338962ae4ece4591c1ce6653e11723bf68980a817aa7",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.1729215618414338,
+        "AP50": 0.3380679703183308,
+        "AP75": 0.1619328602999452
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45460088934653803,
+        "AP50": 0.646116381424849,
+        "AP75": 0.5227217292312534
+      },
+      {
+        "client_id": 2,
+        "AP": 0.1993599396334699,
+        "AP50": 0.46620856105481223,
+        "AP75": 0.1517695214935174
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.23873427142975706,
+        "AP50": 0.42006773829000815,
+        "AP75": 0.2448901518595925
+      },
+      {
+        "client_id": 1,
+        "AP": 0.32937998598256013,
+        "AP50": 0.5832948304645945,
+        "AP75": 0.3372553845214023
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3145383814062944,
+        "AP50": 0.5445267974172605,
+        "AP75": 0.3262489277777878
+      }
+    ]
+  },
+  {
+    "method": "full_ft",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1043__full_ft",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "04067c59d446ff21003db4b839be2d22d1feea58dc2e609be5047c188b9d6ae9",
+    "training_model_state_bytes": 15783235200,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3703712539874993,
+        "AP50": 0.7217650651425077,
+        "AP75": 0.3372693316337899
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4641728066026415,
+        "AP50": 0.656782985508813,
+        "AP75": 0.5317567687520274
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2573768279534641,
+        "AP50": 0.616311627479242,
+        "AP75": 0.20064885223914375
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37454881615661406,
+        "AP50": 0.6726760676423178,
+        "AP75": 0.377855696112807
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37454881615661406,
+        "AP50": 0.6726760676423178,
+        "AP75": 0.377855696112807
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37454881615661406,
+        "AP50": 0.6726760676423178,
+        "AP75": 0.377855696112807
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 7,
+    "checkpoint_sha256": "a85252fd46b39d5c78d6fa223a3f9add9f5cfc0dc1ccd7c15ce15947cbdb485f",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.34933698481908726,
+        "AP50": 0.6625716406498225,
+        "AP75": 0.3338000677177246
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4705272972076761,
+        "AP50": 0.6655518947934368,
+        "AP75": 0.5519423028825852
+      },
+      {
+        "client_id": 2,
+        "AP": 0.23344812351764516,
+        "AP50": 0.5632015393895937,
+        "AP75": 0.16708958456983752
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3586604043349214,
+        "AP50": 0.6376282553656631,
+        "AP75": 0.36530975553964734
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3586604043349214,
+        "AP50": 0.6376282553656631,
+        "AP75": 0.36530975553964734
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3586604043349214,
+        "AP50": 0.6376282553656631,
+        "AP75": 0.36530975553964734
+      }
+    ]
+  },
+  {
+    "method": "fedsa_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1043__fedsa_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "442d34a0fe9e80b6b06065214d56f4003f037b2e0111acc9970d482d338a3af2",
+    "training_model_state_bytes": 131679360,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.06183605607415188,
+        "AP50": 0.14161384819160974,
+        "AP75": 0.034523173801749144
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4503115851638304,
+        "AP50": 0.6279873095331275,
+        "AP75": 0.5207370066707945
+      },
+      {
+        "client_id": 2,
+        "AP": 0.135159204515076,
+        "AP50": 0.31429882070085097,
+        "AP75": 0.08657945505458636
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.06958716777904302,
+        "AP50": 0.13793387612107857,
+        "AP75": 0.06162023229519503
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3317317731130738,
+        "AP50": 0.559648688225597,
+        "AP75": 0.34932039390464165
+      },
+      {
+        "client_id": 2,
+        "AP": 0.13101187040509504,
+        "AP50": 0.25973121398492827,
+        "AP75": 0.11728468478314244
+      }
+    ]
+  },
+  {
+    "method": "fixed_share_b_lora",
+    "exp_name": "dirichlet_weighted_group_skew_alpha0.1__p44__t1043__fixed_share_b_lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "primary",
+    "selected_round": 2,
+    "checkpoint_sha256": "c05a1dee234b6a0b51102d040e4c4274b0c56841fac90b704a4e8afc4f0b6abd",
+    "training_model_state_bytes": 85046400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.19402755493832718,
+        "AP50": 0.3677340912059305,
+        "AP75": 0.16050675323113092
+      },
+      {
+        "client_id": 1,
+        "AP": 0.43900271256240125,
+        "AP50": 0.6276764968246971,
+        "AP75": 0.4861318710140283
+      },
+      {
+        "client_id": 2,
+        "AP": 0.21992243268272843,
+        "AP50": 0.5564780860783702,
+        "AP75": 0.14356119469149112
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.2502588358733662,
+        "AP50": 0.42883674279953543,
+        "AP75": 0.25741435295082377
+      },
+      {
+        "client_id": 1,
+        "AP": 0.31121041806902205,
+        "AP50": 0.5471311477193614,
+        "AP75": 0.3185214848866948
+      },
+      {
+        "client_id": 2,
+        "AP": 0.31228931903740903,
+        "AP50": 0.565988854800987,
+        "AP75": 0.3092933754890299
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p42__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 5,
+    "checkpoint_sha256": "41ec54d46e6a4315ddf01bf54df6ada010dc4252f6722ad64cf562ef763336d2",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3641580909357784,
+        "AP50": 0.7036275774916888,
+        "AP75": 0.3297228322794262
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44624283673161624,
+        "AP50": 0.6159549243022153,
+        "AP75": 0.5279700684489722
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2712485424373931,
+        "AP50": 0.6045230844545824,
+        "AP75": 0.21262923524352692
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.372642977282036,
+        "AP50": 0.6586590283970968,
+        "AP75": 0.37396561785700566
+      },
+      {
+        "client_id": 1,
+        "AP": 0.372642977282036,
+        "AP50": 0.6586590283970968,
+        "AP75": 0.37396561785700566
+      },
+      {
+        "client_id": 2,
+        "AP": 0.372642977282036,
+        "AP50": 0.6586590283970968,
+        "AP75": 0.37396561785700566
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p42__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 11,
+    "checkpoint_sha256": "5aadaf0b72de086a390331f18853c6a67ed4d112a225a78560739c9e793c0156",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.35968061090583003,
+        "AP50": 0.679844301871323,
+        "AP75": 0.3432272021084728
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4526745051211544,
+        "AP50": 0.6138675711747738,
+        "AP75": 0.5309216045191159
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2567104681437874,
+        "AP50": 0.5636697987418582,
+        "AP75": 0.20788550686372892
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3671548724332654,
+        "AP50": 0.6411311558551309,
+        "AP75": 0.37838646240165147
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3671548724332654,
+        "AP50": 0.6411311558551309,
+        "AP75": 0.37838646240165147
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3671548724332654,
+        "AP50": 0.6411311558551309,
+        "AP75": 0.37838646240165147
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p43__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 9,
+    "checkpoint_sha256": "5508399dbec87b3a3b2ae367836f449c2d36c4440a39a00428bd36fd660ee93b",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.37782681988418104,
+        "AP50": 0.738324589186287,
+        "AP75": 0.3540675539562185
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4562010094343221,
+        "AP50": 0.6300713005406993,
+        "AP75": 0.5354484508969845
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2653511469948321,
+        "AP50": 0.5662232459367921,
+        "AP75": 0.22900022494306535
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.38154029372612297,
+        "AP50": 0.6725436395749521,
+        "AP75": 0.3904277741193779
+      },
+      {
+        "client_id": 1,
+        "AP": 0.38154029372612297,
+        "AP50": 0.6725436395749521,
+        "AP75": 0.3904277741193779
+      },
+      {
+        "client_id": 2,
+        "AP": 0.38154029372612297,
+        "AP50": 0.6725436395749521,
+        "AP75": 0.3904277741193779
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p43__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 14,
+    "checkpoint_sha256": "21a2ac2b6a60b72e8de9a16bd20312f5fa7ee6eff468285c8a1c334188a51eb4",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3874503006197879,
+        "AP50": 0.7490863056538591,
+        "AP75": 0.3674471227448045
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4649108873024206,
+        "AP50": 0.6296334313595453,
+        "AP75": 0.5506422669145286
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24269093089937202,
+        "AP50": 0.553381012528916,
+        "AP75": 0.17284613639064328
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3755892550654976,
+        "AP50": 0.6637528527945914,
+        "AP75": 0.3787278800201628
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3755892550654976,
+        "AP50": 0.6637528527945914,
+        "AP75": 0.3787278800201628
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3755892550654976,
+        "AP50": 0.6637528527945914,
+        "AP75": 0.3787278800201628
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p44__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 3,
+    "checkpoint_sha256": "40a8d90d0bd4242068854d02e624ddbb1c18592469edd4710bf1be35124103d5",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38552654950108145,
+        "AP50": 0.7100620140825297,
+        "AP75": 0.36028515685808854
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44610859229448324,
+        "AP50": 0.6164288355607039,
+        "AP75": 0.5237248038621048
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2681505365765951,
+        "AP50": 0.5911631015017269,
+        "AP75": 0.21327183753553916
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37543956057477706,
+        "AP50": 0.6545475556931114,
+        "AP75": 0.3821667920171764
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37543956057477706,
+        "AP50": 0.6545475556931114,
+        "AP75": 0.3821667920171764
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37543956057477706,
+        "AP50": 0.6545475556931114,
+        "AP75": 0.3821667920171764
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__group_random_reference__p44__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 10,
+    "checkpoint_sha256": "14dc37e7d93edbce1b0cb6d7aae5c87dad05b7c66c87254aafdb1efa7ce6047b",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.36510293211659356,
+        "AP50": 0.6873349978605063,
+        "AP75": 0.35265342559971224
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4507662531189197,
+        "AP50": 0.6163290299444556,
+        "AP75": 0.5268877987577567
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27877360398436957,
+        "AP50": 0.6246471238703657,
+        "AP75": 0.21592689468198362
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3767377442928007,
+        "AP50": 0.6592732172355706,
+        "AP75": 0.3818524932353058
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3767377442928007,
+        "AP50": 0.6592732172355706,
+        "AP75": 0.3818524932353058
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3767377442928007,
+        "AP50": 0.6592732172355706,
+        "AP75": 0.3818524932353058
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p42__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 3,
+    "checkpoint_sha256": "49abd0170f79bc4afc28020fe44fe16b3ce3238bf500b16ada19c406cdfbbd3e",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3752968380290955,
+        "AP50": 0.7267726394195761,
+        "AP75": 0.3439003828414263
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44163098781055077,
+        "AP50": 0.6143195727698323,
+        "AP75": 0.514222352663147
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2244149781176755,
+        "AP50": 0.5142396602460195,
+        "AP75": 0.1773032814568769
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.35271156853498586,
+        "AP50": 0.6340741478011921,
+        "AP75": 0.35422401151593075
+      },
+      {
+        "client_id": 1,
+        "AP": 0.35271156853498586,
+        "AP50": 0.6340741478011921,
+        "AP75": 0.35422401151593075
+      },
+      {
+        "client_id": 2,
+        "AP": 0.35271156853498586,
+        "AP50": 0.6340741478011921,
+        "AP75": 0.35422401151593075
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p42__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 11,
+    "checkpoint_sha256": "86d0929547afcc6bc16ab57967e9ff36b4516e436e83d92a73686ee76e019221",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.36420049725376674,
+        "AP50": 0.6887998482080644,
+        "AP75": 0.3529404770321812
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44928721255192594,
+        "AP50": 0.6138331689763243,
+        "AP75": 0.5227654618360604
+      },
+      {
+        "client_id": 2,
+        "AP": 0.25661024937324556,
+        "AP50": 0.6192382481505425,
+        "AP75": 0.17812601963700145
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37280435014390645,
+        "AP50": 0.6619988761285748,
+        "AP75": 0.3746639342869947
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37280435014390645,
+        "AP50": 0.6619988761285748,
+        "AP75": 0.3746639342869947
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37280435014390645,
+        "AP50": 0.6619988761285748,
+        "AP75": 0.3746639342869947
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p43__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 4,
+    "checkpoint_sha256": "31f380acc63b02e70dca7f051d754abc810a45f9f8240c917fb1b24b032c4c2d",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.35570775658829723,
+        "AP50": 0.6828134721930564,
+        "AP75": 0.32323996085510975
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4360347146817786,
+        "AP50": 0.5919796293238593,
+        "AP75": 0.5271876967361877
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2401422393558339,
+        "AP50": 0.5375035242559821,
+        "AP75": 0.18491588843491502
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3483345024292564,
+        "AP50": 0.619502405246327,
+        "AP75": 0.3488595648519777
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3483345024292564,
+        "AP50": 0.619502405246327,
+        "AP75": 0.3488595648519777
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3483345024292564,
+        "AP50": 0.619502405246327,
+        "AP75": 0.3488595648519777
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p43__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 11,
+    "checkpoint_sha256": "f2c0120ef3db2c0855ac7327a19213621614e0c20bc6aa7022b8d83c60c18ec0",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3445409342916066,
+        "AP50": 0.6646150479017674,
+        "AP75": 0.3173795581823209
+      },
+      {
+        "client_id": 1,
+        "AP": 0.43580269659781806,
+        "AP50": 0.5922872818408473,
+        "AP75": 0.5134367498990579
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2587353576895784,
+        "AP50": 0.5725316004692182,
+        "AP75": 0.20362545722244246
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.35820642456270474,
+        "AP50": 0.6322182951347481,
+        "AP75": 0.3614686375910674
+      },
+      {
+        "client_id": 1,
+        "AP": 0.35820642456270474,
+        "AP50": 0.6322182951347481,
+        "AP75": 0.3614686375910674
+      },
+      {
+        "client_id": 2,
+        "AP": 0.35820642456270474,
+        "AP50": 0.6322182951347481,
+        "AP75": 0.3614686375910674
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p44__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "backbone",
+    "selected_round": 3,
+    "checkpoint_sha256": "e61fd66b6272596973d926ee7b38196b49a6721607805952a554f261c4ac8ca8",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.2945475893758438,
+        "AP50": 0.5589329707978714,
+        "AP75": 0.2694557941619869
+      },
+      {
+        "client_id": 1,
+        "AP": 0.441309740341454,
+        "AP50": 0.6155152492138769,
+        "AP75": 0.5127628994062512
+      },
+      {
+        "client_id": 2,
+        "AP": 0.19140013780419896,
+        "AP50": 0.4318855205700355,
+        "AP75": 0.1566794668893877
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.31295457499351814,
+        "AP50": 0.5440413503175843,
+        "AP75": 0.3213019802475041
+      },
+      {
+        "client_id": 1,
+        "AP": 0.31295457499351814,
+        "AP50": 0.5440413503175843,
+        "AP75": 0.3213019802475041
+      },
+      {
+        "client_id": 2,
+        "AP": 0.31295457499351814,
+        "AP50": 0.5440413503175843,
+        "AP75": 0.3213019802475041
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "backbone_ab_r10__dirichlet_weighted_group_skew_alpha0.1__p44__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "backbone",
+    "selected_round": 13,
+    "checkpoint_sha256": "10e5ec3a0e9a6da88dee4e2a33f7f589cadf9d0b2526aecd0c0321c728402b18",
+    "training_model_state_bytes": 206006400,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3102167208937622,
+        "AP50": 0.5869712923920984,
+        "AP75": 0.29480492465523744
+      },
+      {
+        "client_id": 1,
+        "AP": 0.43230156492403504,
+        "AP50": 0.5903202735269071,
+        "AP75": 0.5074315547161705
+      },
+      {
+        "client_id": 2,
+        "AP": 0.22496833533698193,
+        "AP50": 0.5723759175676301,
+        "AP75": 0.1694597619482042
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3278380949449139,
+        "AP50": 0.5820175916889619,
+        "AP75": 0.33618140904460186
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3278380949449139,
+        "AP50": 0.5820175916889619,
+        "AP75": 0.33618140904460186
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3278380949449139,
+        "AP50": 0.5820175916889619,
+        "AP75": 0.33618140904460186
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p42__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 6,
+    "checkpoint_sha256": "186ecd08aa8cf5d9b303b2a371c3ee62fe83524831aec4c6d24cfd511ee2fca4",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.39413644063640857,
+        "AP50": 0.7396709497070184,
+        "AP75": 0.37622955239574185
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44360359603004856,
+        "AP50": 0.6655477008164556,
+        "AP75": 0.512048771486703
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2884827164715681,
+        "AP50": 0.6956700915388385,
+        "AP75": 0.191533662390705
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.39487959745276113,
+        "AP50": 0.7248179152822297,
+        "AP75": 0.38800525755577087
+      },
+      {
+        "client_id": 1,
+        "AP": 0.39487959745276113,
+        "AP50": 0.7248179152822297,
+        "AP75": 0.38800525755577087
+      },
+      {
+        "client_id": 2,
+        "AP": 0.39487959745276113,
+        "AP50": 0.7248179152822297,
+        "AP75": 0.38800525755577087
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p42__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 7,
+    "checkpoint_sha256": "411e5711604c8a540ceac308008b8c9422d9bfe8e5a5687124ac2867fd7f811d",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3967969226826833,
+        "AP50": 0.7541574239408909,
+        "AP75": 0.36304298087234566
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45253718339882154,
+        "AP50": 0.6689334505390603,
+        "AP75": 0.5027304275649023
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27714593061492565,
+        "AP50": 0.6666555287863432,
+        "AP75": 0.18423810554220627
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3959564482099516,
+        "AP50": 0.72893261905168,
+        "AP75": 0.3734714849540669
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3959564482099516,
+        "AP50": 0.72893261905168,
+        "AP75": 0.3734714849540669
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3959564482099516,
+        "AP50": 0.72893261905168,
+        "AP75": 0.3734714849540669
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p43__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 5,
+    "checkpoint_sha256": "2841e3358ee31b830ed30ecaf49bcffd74368099dffc4781062036ca8bcfead1",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.383716898433409,
+        "AP50": 0.7185584334450755,
+        "AP75": 0.36918441642851296
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4375182095816261,
+        "AP50": 0.6467106341727377,
+        "AP75": 0.4992707037368417
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27181941867818793,
+        "AP50": 0.6772427458382224,
+        "AP75": 0.17396391269443684
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.38050731338958077,
+        "AP50": 0.699955252436808,
+        "AP75": 0.3745828522795011
+      },
+      {
+        "client_id": 1,
+        "AP": 0.38050731338958077,
+        "AP50": 0.699955252436808,
+        "AP75": 0.3745828522795011
+      },
+      {
+        "client_id": 2,
+        "AP": 0.38050731338958077,
+        "AP50": 0.699955252436808,
+        "AP75": 0.3745828522795011
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p43__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 7,
+    "checkpoint_sha256": "0fd8b84e164b66988bc9093875e0db4b281b91955993581c79c0c7bf5d87a7bd",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3877825639037771,
+        "AP50": 0.7375225405918894,
+        "AP75": 0.3656678601815083
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4559096321024338,
+        "AP50": 0.6794858493083634,
+        "AP75": 0.5168041854866559
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2641482309068313,
+        "AP50": 0.635621943547007,
+        "AP75": 0.1877852400927281
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.39023532629676716,
+        "AP50": 0.7196528728775569,
+        "AP75": 0.3824990692077437
+      },
+      {
+        "client_id": 1,
+        "AP": 0.39023532629676716,
+        "AP50": 0.7196528728775569,
+        "AP75": 0.3824990692077437
+      },
+      {
+        "client_id": 2,
+        "AP": 0.39023532629676716,
+        "AP50": 0.7196528728775569,
+        "AP75": 0.3824990692077437
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p44__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 9,
+    "checkpoint_sha256": "bb1d444640de6e106f09dc18b47274359c7b1eaaed7855506de8bcd0e8251ec9",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.4033052429851961,
+        "AP50": 0.7533915795129124,
+        "AP75": 0.3816738885109022
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4285827497835399,
+        "AP50": 0.6308662677736857,
+        "AP75": 0.4982035867296043
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2832144629166497,
+        "AP50": 0.703070940413362,
+        "AP75": 0.18870703487784207
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3876927011208793,
+        "AP50": 0.7136432986930641,
+        "AP75": 0.3819847349312779
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3876927011208793,
+        "AP50": 0.7136432986930641,
+        "AP75": 0.3819847349312779
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3876927011208793,
+        "AP50": 0.7136432986930641,
+        "AP75": 0.3819847349312779
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__group_random_reference__p44__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 7,
+    "checkpoint_sha256": "c1056eb5743db8d8579844a053a3330776f1e3dde28c89e114d7da0e9d60bcf8",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.39978362692006364,
+        "AP50": 0.7587965027719374,
+        "AP75": 0.3867080913534408
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4499078796814814,
+        "AP50": 0.665821280020214,
+        "AP75": 0.5178974497931264
+      },
+      {
+        "client_id": 2,
+        "AP": 0.27163580843321594,
+        "AP50": 0.6388296601317341,
+        "AP75": 0.18201158236026424
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3951435878515134,
+        "AP50": 0.7243487951789425,
+        "AP75": 0.3897702774168874
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3951435878515134,
+        "AP50": 0.7243487951789425,
+        "AP75": 0.3897702774168874
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3951435878515134,
+        "AP50": 0.7243487951789425,
+        "AP75": 0.3897702774168874
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p42__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 18,
+    "checkpoint_sha256": "b6468a7aaceb878171da6eb504c4cd0b80eb4ebf0d61b3c4456245a7e5d69215",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3823992347515023,
+        "AP50": 0.7490787948687286,
+        "AP75": 0.35562230148921825
+      },
+      {
+        "client_id": 1,
+        "AP": 0.43399914786597354,
+        "AP50": 0.619701781870057,
+        "AP75": 0.5152317201493508
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2421625967191257,
+        "AP50": 0.5946020181601184,
+        "AP75": 0.18513819400759796
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3694611511958825,
+        "AP50": 0.6795837673068778,
+        "AP75": 0.3744496146746176
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3694611511958825,
+        "AP50": 0.6795837673068778,
+        "AP75": 0.3744496146746176
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3694611511958825,
+        "AP50": 0.6795837673068778,
+        "AP75": 0.3744496146746176
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p42__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 20,
+    "checkpoint_sha256": "01943b31d5051f3b7b83c7287280f351cb8b4515f3bac4f6c0dca240842760fa",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38254962040204477,
+        "AP50": 0.7553258543823584,
+        "AP75": 0.34366137125063756
+      },
+      {
+        "client_id": 1,
+        "AP": 0.445595293319543,
+        "AP50": 0.6180557553298331,
+        "AP75": 0.5404095845368759
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24636911169688522,
+        "AP50": 0.5924280158644432,
+        "AP75": 0.18120413845820207
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37687722223517417,
+        "AP50": 0.6820266541347011,
+        "AP75": 0.3780324470163484
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37687722223517417,
+        "AP50": 0.6820266541347011,
+        "AP75": 0.3780324470163484
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37687722223517417,
+        "AP50": 0.6820266541347011,
+        "AP75": 0.3780324470163484
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p43__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 20,
+    "checkpoint_sha256": "7167055110ce0cf61a29469af76c77e0835ea1a7809e9561dca6039146f2dab2",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.39014275799356957,
+        "AP50": 0.7656620224187454,
+        "AP75": 0.34317165471908817
+      },
+      {
+        "client_id": 1,
+        "AP": 0.42952493437444306,
+        "AP50": 0.6218243246701509,
+        "AP75": 0.5057385644117061
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2762419315266482,
+        "AP50": 0.664201684365584,
+        "AP75": 0.18255155957099353
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3770998622327326,
+        "AP50": 0.6959798753583447,
+        "AP75": 0.3631461848773309
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3770998622327326,
+        "AP50": 0.6959798753583447,
+        "AP75": 0.3631461848773309
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3770998622327326,
+        "AP50": 0.6959798753583447,
+        "AP75": 0.3631461848773309
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p43__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 20,
+    "checkpoint_sha256": "7a2ac1d9ed669eddd3feaa445555adc2f0b4f514bf094d12df276de5f0ca3374",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38519944285077246,
+        "AP50": 0.7610934720987821,
+        "AP75": 0.35289819970116887
+      },
+      {
+        "client_id": 1,
+        "AP": 0.43689466718411707,
+        "AP50": 0.6134957990206702,
+        "AP75": 0.522100555318662
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2841887438352485,
+        "AP50": 0.688317125440187,
+        "AP75": 0.19032729614298374
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3817646616081599,
+        "AP50": 0.7031012446855109,
+        "AP75": 0.37548915141782063
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3817646616081599,
+        "AP50": 0.7031012446855109,
+        "AP75": 0.37548915141782063
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3817646616081599,
+        "AP50": 0.7031012446855109,
+        "AP75": 0.37548915141782063
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p44__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "decoder",
+    "selected_round": 20,
+    "checkpoint_sha256": "e807b3b2bae62b61e770aa3a9e333e83f84d2bd1c7be445891fc14e12205be3a",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.37039552132024633,
+        "AP50": 0.7285164366842863,
+        "AP75": 0.32878797090357675
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4509087986270557,
+        "AP50": 0.6520804308885447,
+        "AP75": 0.5326352866133525
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2212377929818717,
+        "AP50": 0.5337631234526983,
+        "AP75": 0.15208700022241017
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.36597905226631244,
+        "AP50": 0.6771648630564573,
+        "AP75": 0.35595383204666114
+      },
+      {
+        "client_id": 1,
+        "AP": 0.36597905226631244,
+        "AP50": 0.6771648630564573,
+        "AP75": 0.35595383204666114
+      },
+      {
+        "client_id": 2,
+        "AP": 0.36597905226631244,
+        "AP50": 0.6771648630564573,
+        "AP75": 0.35595383204666114
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "decoder_ab_r35__dirichlet_weighted_group_skew_alpha0.1__p44__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "decoder",
+    "selected_round": 20,
+    "checkpoint_sha256": "cc7c96059b0f66445412687e34d2a449cc9eefe99df19346426e4fb4f5418c45",
+    "training_model_state_bytes": 210384000,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3434237857936833,
+        "AP50": 0.6832251408321892,
+        "AP75": 0.32044502314581513
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44269637534755957,
+        "AP50": 0.6420171865410145,
+        "AP75": 0.5318273540514687
+      },
+      {
+        "client_id": 2,
+        "AP": 0.22818919646366095,
+        "AP50": 0.5410934468548632,
+        "AP75": 0.17056078531564167
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.35417228840369436,
+        "AP50": 0.6481956948150593,
+        "AP75": 0.3625608299981485
+      },
+      {
+        "client_id": 1,
+        "AP": 0.35417228840369436,
+        "AP50": 0.6481956948150593,
+        "AP75": 0.3625608299981485
+      },
+      {
+        "client_id": 2,
+        "AP": 0.35417228840369436,
+        "AP50": 0.6481956948150593,
+        "AP75": 0.3625608299981485
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p42__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 8,
+    "checkpoint_sha256": "3fd04cb74e01db4297a32cd32e9446fef781f0f3f5256145aee958c3f1316c16",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.37213824433224063,
+        "AP50": 0.7222093772820348,
+        "AP75": 0.34128229347122746
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4630003094630947,
+        "AP50": 0.6404526393775288,
+        "AP75": 0.546954660290016
+      },
+      {
+        "client_id": 2,
+        "AP": 0.28350355888222234,
+        "AP50": 0.6375621323675855,
+        "AP75": 0.21872546645666113
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3895490152167519,
+        "AP50": 0.6989328571824031,
+        "AP75": 0.38972754531480225
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3895490152167519,
+        "AP50": 0.6989328571824031,
+        "AP75": 0.38972754531480225
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3895490152167519,
+        "AP50": 0.6989328571824031,
+        "AP75": 0.38972754531480225
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p42__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 4,
+    "checkpoint_sha256": "504a100c38ce264c3e56cff2a40508b161ac0ba5105f00dfc2928b9769d711b7",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3717717484775038,
+        "AP50": 0.7074965429955071,
+        "AP75": 0.33485904073898276
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4553324505217735,
+        "AP50": 0.6568400241896177,
+        "AP75": 0.5221534378943989
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2583953397177041,
+        "AP50": 0.5776882224650416,
+        "AP75": 0.19311197751592946
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3753418006628959,
+        "AP50": 0.6751624159444433,
+        "AP75": 0.36985606312061137
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3753418006628959,
+        "AP50": 0.6751624159444433,
+        "AP75": 0.36985606312061137
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3753418006628959,
+        "AP50": 0.6751624159444433,
+        "AP75": 0.36985606312061137
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p43__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 6,
+    "checkpoint_sha256": "c0a2551b2b97bd6274f03a4a67c12602f2f58aea366c64d3b6e4b97e8ab00024",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.37602391148304565,
+        "AP50": 0.7382396474245045,
+        "AP75": 0.32658648232337123
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4564593091525186,
+        "AP50": 0.6371337249923799,
+        "AP75": 0.5275155947146012
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26011793125860394,
+        "AP50": 0.5554870661836329,
+        "AP75": 0.21778933782362675
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3781542965676151,
+        "AP50": 0.6744200905700192,
+        "AP75": 0.3735511783068428
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3781542965676151,
+        "AP50": 0.6744200905700192,
+        "AP75": 0.3735511783068428
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3781542965676151,
+        "AP50": 0.6744200905700192,
+        "AP75": 0.3735511783068428
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p43__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 7,
+    "checkpoint_sha256": "9433e662917ffca11197aff27e083b8b4356c6fbf20060c900b60ac4c8526a56",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38860427273387843,
+        "AP50": 0.7288779844091771,
+        "AP75": 0.37262855016137986
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4533146946992904,
+        "AP50": 0.6421913509586908,
+        "AP75": 0.5229456843901171
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2735752245977115,
+        "AP50": 0.5937879210065702,
+        "AP75": 0.22331881594817624
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3823299721830308,
+        "AP50": 0.6749595002917603,
+        "AP75": 0.3870152477864226
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3823299721830308,
+        "AP50": 0.6749595002917603,
+        "AP75": 0.3870152477864226
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3823299721830308,
+        "AP50": 0.6749595002917603,
+        "AP75": 0.3870152477864226
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p44__t1042__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 8,
+    "checkpoint_sha256": "f097af3f0ee77546a9d4e1c7aebb3abef0f01757cb6306dbc4802f7906f0d604",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3854470507951164,
+        "AP50": 0.7492289921956354,
+        "AP75": 0.3517689966554925
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4491365978231956,
+        "AP50": 0.6232549790105848,
+        "AP75": 0.5267627768005253
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26851397044777525,
+        "AP50": 0.5933203236374696,
+        "AP75": 0.2091644796139097
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.38439309075944667,
+        "AP50": 0.686741750884534,
+        "AP75": 0.38298277145869275
+      },
+      {
+        "client_id": 1,
+        "AP": 0.38439309075944667,
+        "AP50": 0.686741750884534,
+        "AP75": 0.38298277145869275
+      },
+      {
+        "client_id": 2,
+        "AP": 0.38439309075944667,
+        "AP50": 0.686741750884534,
+        "AP75": 0.38298277145869275
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__group_random_reference__p44__t1043__lora",
+    "condition": "group_random_reference",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 9,
+    "checkpoint_sha256": "5a94384a1421c40dfcda07d63f68be1b22a0e98ff9fd41f35bf022b90a1f6000",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3644086553700319,
+        "AP50": 0.6896340313993,
+        "AP75": 0.349681862840842
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45485172285050235,
+        "AP50": 0.616729513637857,
+        "AP75": 0.5405989050630842
+      },
+      {
+        "client_id": 2,
+        "AP": 0.2922294497166668,
+        "AP50": 0.6527249712271679,
+        "AP75": 0.2254566811405791
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3831626029492369,
+        "AP50": 0.6707818353059515,
+        "AP75": 0.3901240913882521
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3831626029492369,
+        "AP50": 0.6707818353059515,
+        "AP75": 0.3901240913882521
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3831626029492369,
+        "AP50": 0.6707818353059515,
+        "AP75": 0.3901240913882521
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p42__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 9,
+    "checkpoint_sha256": "83041a07f5fdcf3ecbe84a83bf68eafff5d5de93b21ba60f6ab3784a56e67a6e",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.38443397109065314,
+        "AP50": 0.7449918739963648,
+        "AP75": 0.3594410393601436
+      },
+      {
+        "client_id": 1,
+        "AP": 0.4547317551392435,
+        "AP50": 0.6180029542606142,
+        "AP75": 0.5402243332887018
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26373723289749096,
+        "AP50": 0.6041037708482162,
+        "AP75": 0.21296421957389805
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3821782181968591,
+        "AP50": 0.679481623034734,
+        "AP75": 0.38871390560730595
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3821782181968591,
+        "AP50": 0.679481623034734,
+        "AP75": 0.38871390560730595
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3821782181968591,
+        "AP50": 0.679481623034734,
+        "AP75": 0.38871390560730595
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p42__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 42,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 6,
+    "checkpoint_sha256": "3a40e8e0b0fad8b54cc02cff4bebedb1910fd6f998d937425f774e7866e79569",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3902992646601793,
+        "AP50": 0.7368207427386044,
+        "AP75": 0.37487000625955014
+      },
+      {
+        "client_id": 1,
+        "AP": 0.459189718050281,
+        "AP50": 0.6485398195220691,
+        "AP75": 0.5420263928261911
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24500044579311525,
+        "AP50": 0.5486998567580584,
+        "AP75": 0.19914500867069085
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.37876577883088347,
+        "AP50": 0.676040539258334,
+        "AP75": 0.3871936100443721
+      },
+      {
+        "client_id": 1,
+        "AP": 0.37876577883088347,
+        "AP50": 0.676040539258334,
+        "AP75": 0.3871936100443721
+      },
+      {
+        "client_id": 2,
+        "AP": 0.37876577883088347,
+        "AP50": 0.676040539258334,
+        "AP75": 0.3871936100443721
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p43__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 8,
+    "checkpoint_sha256": "6a17ea2d5605c08603fd8d87e0029a7124acfd4fafd2f3d9117b7658156ded25",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3518132952544823,
+        "AP50": 0.7072803573886166,
+        "AP75": 0.30524523540483217
+      },
+      {
+        "client_id": 1,
+        "AP": 0.445650637799827,
+        "AP50": 0.6070802030363622,
+        "AP75": 0.5283749440793637
+      },
+      {
+        "client_id": 2,
+        "AP": 0.26083593117100284,
+        "AP50": 0.6141523668309192,
+        "AP75": 0.1889667924112377
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.3609674813526008,
+        "AP50": 0.6550141877890698,
+        "AP75": 0.3571747589959503
+      },
+      {
+        "client_id": 1,
+        "AP": 0.3609674813526008,
+        "AP50": 0.6550141877890698,
+        "AP75": 0.3571747589959503
+      },
+      {
+        "client_id": 2,
+        "AP": 0.3609674813526008,
+        "AP50": 0.6550141877890698,
+        "AP75": 0.3571747589959503
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p43__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 43,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 11,
+    "checkpoint_sha256": "1fc7bc99838093de9cc6210ab9abe76d061ce18d888e46bd35f6d58dc2ba2787",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.33266096829855135,
+        "AP50": 0.6747826513804438,
+        "AP75": 0.28188828247820885
+      },
+      {
+        "client_id": 1,
+        "AP": 0.44810260117665945,
+        "AP50": 0.6006881585637734,
+        "AP75": 0.5298608488810562
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24724643775344637,
+        "AP50": 0.5432300149028693,
+        "AP75": 0.20572185434793946
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.345348574334035,
+        "AP50": 0.613430271033256,
+        "AP75": 0.3468020225690443
+      },
+      {
+        "client_id": 1,
+        "AP": 0.345348574334035,
+        "AP50": 0.613430271033256,
+        "AP75": 0.3468020225690443
+      },
+      {
+        "client_id": 2,
+        "AP": 0.345348574334035,
+        "AP50": 0.613430271033256,
+        "AP75": 0.3468020225690443
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p44__t1042__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1042,
+    "study": "fair",
+    "selected_round": 4,
+    "checkpoint_sha256": "2c4b7a403a2df27884bf1f5017443e69ab1f32bd4eb791fdcb164cfb7457b6bb",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.3403313038055707,
+        "AP50": 0.6356971606185073,
+        "AP75": 0.3251640905783786
+      },
+      {
+        "client_id": 1,
+        "AP": 0.45822094646504974,
+        "AP50": 0.667899539446587,
+        "AP75": 0.5437387221664597
+      },
+      {
+        "client_id": 2,
+        "AP": 0.23912683014677522,
+        "AP50": 0.5360687926525363,
+        "AP75": 0.19115467458503344
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.33457200987411906,
+        "AP50": 0.6040258576802847,
+        "AP75": 0.3346522647015973
+      },
+      {
+        "client_id": 1,
+        "AP": 0.33457200987411906,
+        "AP50": 0.6040258576802847,
+        "AP75": 0.3346522647015973
+      },
+      {
+        "client_id": 2,
+        "AP": 0.33457200987411906,
+        "AP50": 0.6040258576802847,
+        "AP75": 0.3346522647015973
+      }
+    ]
+  },
+  {
+    "method": "lora",
+    "exp_name": "fair_ab_r8__dirichlet_weighted_group_skew_alpha0.1__p44__t1043__lora",
+    "condition": "dirichlet_weighted_group_skew_alpha0.1",
+    "partition_seed": 44,
+    "training_seed": 1043,
+    "study": "fair",
+    "selected_round": 10,
+    "checkpoint_sha256": "5df9b87194465c4cdd54151bb6042203415063ea11e56ad014676793d2a94a33",
+    "training_model_state_bytes": 212780160,
+    "local": [
+      {
+        "client_id": 0,
+        "AP": 0.367429087194178,
+        "AP50": 0.7004878628722926,
+        "AP75": 0.3628248755969785
+      },
+      {
+        "client_id": 1,
+        "AP": 0.46016955388306713,
+        "AP50": 0.6374589132957278,
+        "AP75": 0.5455369062689253
+      },
+      {
+        "client_id": 2,
+        "AP": 0.24826229551734036,
+        "AP50": 0.5819985678150669,
+        "AP75": 0.1802610957586584
+      }
+    ],
+    "common": [
+      {
+        "client_id": 0,
+        "AP": 0.364120884183369,
+        "AP50": 0.6466991005777031,
+        "AP75": 0.3722456423827849
+      },
+      {
+        "client_id": 1,
+        "AP": 0.364120884183369,
+        "AP50": 0.6466991005777031,
+        "AP75": 0.3722456423827849
+      },
+      {
+        "client_id": 2,
+        "AP": 0.364120884183369,
+        "AP50": 0.6466991005777031,
+        "AP75": 0.3722456423827849
+      }
+    ]
+  }
+]
