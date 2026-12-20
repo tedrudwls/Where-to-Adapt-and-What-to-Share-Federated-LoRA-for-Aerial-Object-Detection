@@ -1,0 +1,56 @@
+[
+  {
+    "manifest": "split_official_v6_dirichlet_a0.1_c3_s42.json",
+    "historical_sha256": "73b23bdab88baa2b5efa3ae264573289291195f3fe8e49f01779b90ed2a48b5c",
+    "candidate_sha256": "a380826f6e97c1521ea38588bd7f361517ddffd26909becea0bb685e2aa32107",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_dirichlet_a0.1_c3_s43.json",
+    "historical_sha256": "bda2cb70be6c36a7ef525dcd5b39c436b1e48697740f64399e75eb85ad9529b6",
+    "candidate_sha256": "b8c01f66fccb01bc561153f1eb8bd1aab8747d04b47c14c858f79f5d1d3c26d8",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_dirichlet_a0.1_c3_s44.json",
+    "historical_sha256": "649cd6b0b1d62eea97ae49d3cdb6bfc9dcf11eb14da6264a1ff92eb57f8edbfa",
+    "candidate_sha256": "e1dd7e9935a9819b3df43890f6a8c4879ef5e0ea11b32485c66d8fed94a17f79",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_dirichlet_a0.4_c3_s42.json",
+    "historical_sha256": "74a45a37f4b05c474564993ff15f5548875f3e767abc19a0d2d30f195e1754c5",
+    "candidate_sha256": "553106617dd8308e452fc21c9cd5f0fcc1c2f5b74aaedfc445bcae05ed001e08",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_dirichlet_a0.4_c3_s43.json",
+    "historical_sha256": "728f9e3e25f723b69633cd6ec80a954a7c2c61912287774839032ef9611b3afa",
+    "candidate_sha256": "da0e3e5316a61fd2eec8ac68b30f4a33a721d0aa7deab1e6e2460b17aa1a73a3",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_dirichlet_a0.4_c3_s44.json",
+    "historical_sha256": "1bbbaece99f32c320de2505f3c83dbfa9b323170bab56b0f43a5c876d6da55b3",
+    "candidate_sha256": "560985d0cf5d70e0bf82aab1bf2cb94050f82e52923bcdf6555f64669deecb89",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_iid_c3_s42.json",
+    "historical_sha256": "7d5528936dfc8074a1be02d8fcc93f81db5c924059a2d7cbe3062cedf2b08684",
+    "candidate_sha256": "b4de943b5e2e5d822ed96aff133ef39019bf4b05126d000480b8a0c9a3ecfc4c",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_iid_c3_s43.json",
+    "historical_sha256": "65eaf4d29600cb50ef2730828882926b563b5ded220485095afda85d0b3951c4",
+    "candidate_sha256": "8491b7d1ebc9304e589f3efeb5b0a12e6b36eff32c4410804b9cec1df20df2bd",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  },
+  {
+    "manifest": "split_official_v6_iid_c3_s44.json",
+    "historical_sha256": "20ddd2f3ef91829ea6e618e423b9b32f68d857905db9d7aaa39f8f86ef173269",
+    "candidate_sha256": "cd88c82cdf29bb38916c5dae8f9a70d168012a974ab310754a81b1fa911b00f3",
+    "edit": "metadata.data_root replaced for portability, JSON reserialized"
+  }
+]

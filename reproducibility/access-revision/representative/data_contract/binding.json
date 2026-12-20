@@ -1,0 +1,43 @@
+{
+  "accepted_original_loader_ledger_sha256": "5fb3dd17085f4af79a2d687fe6504245a9cc662fdfb82aa08812ab8cd16e7a17",
+  "packaged_loader_ledger_sha256": "ec7c00d158270c78f1174a93c12f556ebe5ddb1938fbcef3467f7f614ef40485",
+  "original_historical_manifest_sha256": "74a45a37f4b05c474564993ff15f5548875f3e767abc19a0d2d30f195e1754c5",
+  "public_source_inventory_sha256": "6cf905e5a6add4c53bb504ab4e1fc026a3af5ff25bc8ffa8192c12a0262f0791",
+  "role_counts": {
+    "train": 14160,
+    "validation": 4046,
+    "test": 2023
+  },
+  "original_split_counts": {
+    "test": 2241,
+    "train": 15761,
+    "val": 4514
+  },
+  "accepted_manifests": {
+    "dirichlet_weighted_group_skew_alpha0.1_s42": {
+      "original_sha256": "c4e463c1fbaff8082855863f66743cf0296c1d6dbbca48c049021e413c350a9a",
+      "normalized_sha256": "8f6d6f2e0b2543be91cc48701e1bf53f58f3a117460a395af74f4ee383f07dc6"
+    },
+    "dirichlet_weighted_group_skew_alpha0.1_s43": {
+      "original_sha256": "4b80eedf9197fd33a23520a53310889b62051ad36b0d743e5f191a138f395028",
+      "normalized_sha256": "927d739b4395bf02f6a4f1d4e53712cc128e0c80c3f1aa951d54d86b9de7c7c1"
+    },
+    "dirichlet_weighted_group_skew_alpha0.1_s44": {
+      "original_sha256": "fefa8c57dd474d0efe9816c4bd2815272d5391701843009cdf20486870dd24ce",
+      "normalized_sha256": "42e203fef42de3c0890720d093b266ef919c10e8a87c7d38a8d324775ca4dc2d"
+    },
+    "group_random_reference_s42": {
+      "original_sha256": "d3c5ce468282a788e29a8d3dd7ed2e7cfeb1e6d495ebc350aa9d6bcb4b07bb21",
+      "normalized_sha256": "29d5063fb9ee4bd71d9172eb3bf434b34e6b7dd10e40a61ed1574824b51f13d4"
+    },
+    "group_random_reference_s43": {
+      "original_sha256": "7dfdb0218f74fbf1493cb3ee8beccab3165e161a586b1a904e33770f77e419c1",
+      "normalized_sha256": "f783b9e03298d722a857d4290fa4795e0a5da3e5f585369d063a16cd029a5c5c"
+    },
+    "group_random_reference_s44": {
+      "original_sha256": "30b337fe7c3073512abd4553910e67f009c9fc4e3245e2d1bb2a6d8e8aaec39c",
+      "normalized_sha256": "a72483168b8d09fc025e995b399612bdbb9258ab2a8c02a31b5e270ef4d930b0"
+    }
+  },
+  "frozen_assignments_sha256": "684c9b46a1eaca18fd98c925eebf08ce4bb01e6b1b993e7d942c29cd67c562ef"
+}

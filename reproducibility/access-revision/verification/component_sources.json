@@ -1,0 +1,18 @@
+{
+  "representative": {
+    "archive": "r204_representative_rc1.zip",
+    "sha256": "01ec7643acbcd0f7c2088f6b2cd2fc258e8e15e4240b39456396bd426449948f"
+  },
+  "tables": {
+    "archive": "r204_portable_tables.zip",
+    "sha256": "7b12423badd3657f9722fe0a66ed59fb51950cce90d090aa46c4fc762bb3f973"
+  },
+  "splits": {
+    "archive": "r204-splits-rc1.zip",
+    "sha256": "298a06016174d905e60bbf326e46b0124d4657a89ece02eeb72374aa7a2b10ec"
+  },
+  "index": {
+    "archive": "r204-index-rc2.zip",
+    "sha256": "dc2746989528cd86b3380328da037c64d2f7557e0ee5c202764d1a7b0a1b24d5"
+  }
+}

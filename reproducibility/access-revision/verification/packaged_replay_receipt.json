@@ -1,0 +1,109 @@
+{
+  "status": "private_packaged_replay_verified",
+  "run": "group_random_reference__p42__t1042__lora",
+  "selected_round": 5,
+  "gpu": "NVIDIA RTX A6000",
+  "runtime": {
+    "torch": "2.5.1+cu124",
+    "ultralytics": "8.4.126"
+  },
+  "tar_sha256": "1be8e45d0e8f81c92203641cd9fea65f4c563d613e5d74f0ba2c7acc434538ce",
+  "member": "checkpoints/representative_replay/group_random_reference__p42__t1042__lora/best_federated.pt",
+  "candidate_member_sha256": "ba43e8d91fa912cd0332ff86909a70e41c65a3e1a33f210987446eee3c04eb05",
+  "source_checkpoint_sha256": "99996d8ad103589df5ed5cd4ca9ac8187eb60a3df7f563272f86bc2d58945251",
+  "reference_result_sha256": "07c39b3651a0aba03987c27b91f75f06366851288f256f52a625bd3e8c08a30e",
+  "base_sha256": "6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f",
+  "test_catalog_sha256": "b442575a12c6cba11582a2a5806edfa37e3026d9a8e54eb8040df2c90cbd5e33",
+  "in_memory_base_path_fields_resolved": [
+    "architecture.model_weight_path",
+    "experiment.model_weights"
+  ],
+  "client_model_state_sha256": [
+    "f6988aca2a3a05038db8265fa1629f973048c9f6cc61e8b59a12538edc204b5e",
+    "f6988aca2a3a05038db8265fa1629f973048c9f6cc61e8b59a12538edc204b5e",
+    "f6988aca2a3a05038db8265fa1629f973048c9f6cc61e8b59a12538edc204b5e"
+  ],
+  "restoration": {
+    "clients": [
+      {
+        "client_id": 0,
+        "shared_exact_match": true,
+        "local_factor_role": null,
+        "local_exact_match": null,
+        "frozen_base_exact_match": true
+      },
+      {
+        "client_id": 1,
+        "shared_exact_match": true,
+        "local_factor_role": null,
+        "local_exact_match": null,
+        "frozen_base_exact_match": true
+      },
+      {
+        "client_id": 2,
+        "shared_exact_match": true,
+        "local_factor_role": null,
+        "local_exact_match": null,
+        "frozen_base_exact_match": true
+      }
+    ],
+    "model_count": 3,
+    "all_restored_tensors_exactly_match_checkpoint": true,
+    "shared_tensor_count": 123,
+    "shared_tensor_bytes": 1773168,
+    "local_factor_role": null
+  },
+  "forward_counts": [
+    {
+      "client_id": 0,
+      "actual_images_expected_and_seen": 4046,
+      "actual_forwards_expected_and_seen": 507,
+      "warmup_forwards_expected_and_seen": 4
+    },
+    {
+      "client_id": 1,
+      "actual_images_expected_and_seen": 4046,
+      "actual_forwards_expected_and_seen": 507,
+      "warmup_forwards_expected_and_seen": 4
+    },
+    {
+      "client_id": 2,
+      "actual_images_expected_and_seen": 4046,
+      "actual_forwards_expected_and_seen": 507,
+      "warmup_forwards_expected_and_seen": 4
+    }
+  ],
+  "pooled_images": 2023,
+  "test_folds": [
+    679,
+    669,
+    675
+  ],
+  "reference_summary_fraction": {
+    "local_AP": 0.369427718981646,
+    "local_AP50": 0.6659983873888814,
+    "local_AP75": 0.3623591749177546,
+    "worst_client_AP": 0.2863484062709224,
+    "common_AP": 0.38710495269259043,
+    "common_AP50": 0.6941858704080724,
+    "common_AP75": 0.3855093791835517
+  },
+  "candidate_summary_fraction": {
+    "local_AP": 0.369427718981646,
+    "local_AP50": 0.6659983873888814,
+    "local_AP75": 0.3623591749177546,
+    "worst_client_AP": 0.2863484062709224,
+    "common_AP": 0.38710495269259043,
+    "common_AP50": 0.6941858704080724,
+    "common_AP75": 0.3855093791835517
+  },
+  "comparison": {
+    "float_values_compared": 499,
+    "max_absolute_difference_fraction": 0.0,
+    "tolerance_fraction": 1e-06,
+    "values_outside_tolerance": 0,
+    "first_differences": []
+  },
+  "training_performed": false,
+  "public_download_exercised": false
+}
